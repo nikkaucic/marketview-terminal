@@ -1,0 +1,895 @@
+{
+ "generated_at": "2026-12-28T06:53:58Z",
+ "mode": "intraday",
+ "macro_predictions": [
+  {
+   "id": "mp_8391e810f1b58a8b",
+   "event": "Core PCE + GDP",
+   "kind": "core_pce",
+   "metric": "Core PCE Price Index m/m",
+   "release_utc": "2026-12-23T13:30:00Z",
+   "impact": "HIGH",
+   "consensus": "0.2%",
+   "previous": "0.3%",
+   "kalshi_odds": "How much will core PCE increase in Nov 2026: “Above 0.2%” 45% · fund 40%",
+   "fund_prediction": "0.2% Core PCE Price Index m/m (in line with consensus 0.2%)",
+   "predicted_value": 0.2,
+   "direction_vs_consensus": "inline",
+   "p_pivot_yes": 0.4,
+   "kalshi_pivot": {
+    "price": 0.45,
+    "question": "Above 0.2%",
+    "strike": 0.2,
+    "strike_type": "greater",
+    "ticker": "KXPCECORE-26NOV-T0.2"
+   },
+   "confidence": 0.55,
+   "rationale": "Trend has been decelerating from 0.3% and goods/shelter disinflation continues, so 0.2% is the most likely landing spot with a slight skew toward 0.1%.",
+   "expected_market_impact": "An inline-to-soft print would nudge 10y yields and the dollar lower and give equities a modest lift on continued disinflation hopes; a hot 0.3%+ print would do the opposite.",
+   "sector_impacts": [
+    {
+     "direction": "up",
+     "note": "Defensive sector benefits from lower rate pressure.",
+     "sector": "Health Care"
+    },
+    {
+     "direction": "up",
+     "note": "Rate-sensitive dividend payer gains if yields ease.",
+     "sector": "Telecom"
+    }
+   ],
+   "affected_tickers": [
+    "T",
+    "BMY"
+   ],
+   "affected_detail": [
+    {
+     "direction": "up",
+     "ticker": "T",
+     "why": "High-dividend telecom sensitive to falling yields."
+    },
+    {
+     "direction": "up",
+     "ticker": "BMY",
+     "why": "Defensive, benefits modestly from softer rates."
+    }
+   ],
+   "sealed_at": "2026-12-22T06:35:59Z",
+   "sealed_hash": "8deec1472f3aa556e60187980132dc5937cdfd6f008e4927dbabb557f8b8811c",
+   "hash_verified": true,
+   "status": "graded",
+   "actual": "0.2%",
+   "grade": {
+    "verdict": "correct",
+    "direction_correct": true,
+    "actual_direction": "inline",
+    "abs_error": 0.0,
+    "consensus_abs_error": 0.0,
+    "kalshi_outcome": 0,
+    "brier_fund": 0.16,
+    "brier_kalshi": 0.2025,
+    "beat_kalshi": true,
+    "actual_source": "kalshi_settlement",
+    "graded_at": "2026-12-23T21:58:49Z"
+   },
+   "version": "macro-pred-1.0.0"
+  },
+  {
+   "id": "mp_6d6befccaf73cd24",
+   "event": "GDP + Core PCE",
+   "kind": "gdp",
+   "metric": "Final GDP q/q",
+   "release_utc": "2026-12-23T13:30:00Z",
+   "impact": "HIGH",
+   "consensus": "4.3%",
+   "previous": "4.3%",
+   "kalshi_odds": null,
+   "fund_prediction": "4.3% Final GDP q/q (in line with consensus 4.3%)",
+   "predicted_value": 4.3,
+   "direction_vs_consensus": "inline",
+   "p_pivot_yes": null,
+   "kalshi_pivot": null,
+   "confidence": 0.65,
+   "rationale": "Final GDP reading rarely deviates from the prior estimate this late in the revision cycle, so matching the 4.3% consensus/previous is the base case.",
+   "expected_market_impact": "A confirmed strong 4.3% growth print paired with cooling inflation supports a goldilocks narrative, lifting cyclicals and keeping yields range-bound; the dollar impact should be muted given no surprise.",
+   "sector_impacts": [
+    {
+     "direction": "up",
+     "note": "Strong growth confirmation supports industrial demand outlook.",
+     "sector": "Industrials"
+    }
+   ],
+   "affected_tickers": [
+    "LMT"
+   ],
+   "affected_detail": [
+    {
+     "direction": "up",
+     "ticker": "LMT",
+     "why": "Industrial defense name benefits from confirmed robust growth."
+    }
+   ],
+   "sealed_at": "2026-12-22T06:35:59Z",
+   "sealed_hash": "2ce3cd475f145ba3dc77625f2c90ad1dbe911814a15df81cce6f8f64d7903b77",
+   "hash_verified": true,
+   "status": "graded",
+   "actual": "4.3%",
+   "grade": {
+    "verdict": "correct",
+    "direction_correct": true,
+    "actual_direction": "inline",
+    "abs_error": 0.0,
+    "consensus_abs_error": 0.0,
+    "kalshi_outcome": null,
+    "brier_fund": null,
+    "brier_kalshi": null,
+    "beat_kalshi": null,
+    "actual_source": "bea:gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+    "graded_at": "2026-12-28T04:40:35Z"
+   },
+   "version": "macro-pred-1.0.0"
+  }
+ ],
+ "macro_track_record": {
+  "total": 2,
+  "graded": 2,
+  "correct": 2,
+  "direction_graded": 2,
+  "vs_kalshi_brier": -0.0425,
+  "fund_brier": 0.16,
+  "kalshi_brier": 0.2025,
+  "brier_n": 1,
+  "beat_consensus": 0,
+  "error_graded": 2,
+  "note": "vs_kalshi_brier = fund Brier minus Kalshi Brier on the pivot market; negative means the fund beat the market"
+ },
+ "news": [
+  {
+   "id": "news_ea516bc84ba5438a",
+   "published_at": "2026-12-28T05:36:29Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+   "headline": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+   "impact_summary": "Asian refiners bolstering oil-supply deals for 2027 signals tightening crude sourcing dynamics affecting input costs.",
+   "tickers": [],
+   "category": "macro",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_6cecd3c6c21e08e8",
+   "published_at": "2026-12-28T05:00:02Z",
+   "source": "FT",
+   "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+   "headline": "China puts brakes on infrastructure spending splurge",
+   "impact_summary": "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP).",
+   "tickers": [
+    "CAT",
+    "CMI",
+    "DE",
+    "LIN",
+    "UNP"
+   ],
+   "category": "ticker",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_7dbf1819bc59142f",
+   "published_at": "2026-12-28T04:16:21Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+   "headline": "Megaspeed Has Until February on Criminal Charges",
+   "impact_summary": "Megaspeed given until February to respond to criminal charges, keeping Nvidia chip-smuggling probe in focus.",
+   "tickers": [
+    "NVDA"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_78ddda8614e386c1",
+   "published_at": "2026-12-28T02:45:57Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+   "headline": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+   "impact_summary": "Trump will let China chip export curbs become law, restricting NVDA/AMD/MU sales into China.",
+   "tickers": [
+    "AMD",
+    "MU",
+    "NVDA"
+   ],
+   "category": "ticker",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_2bbdb197ab7ad0d3",
+   "published_at": "2026-12-28T02:29:38Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+   "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+   "impact_summary": "Singapore criminal charges over illicit Nvidia chip transshipment highlight enforcement risk around China export controls.",
+   "tickers": [
+    "NVDA"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_a2bc079505e09f2d",
+   "published_at": "2026-12-28T02:16:08Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+   "headline": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+   "impact_summary": "BOJ flagged weak-yen concerns, keeping policy normalization and FX volatility in play for global rates/trade.",
+   "tickers": [],
+   "category": "macro",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_b4240d8b6f35be3e",
+   "published_at": "2026-12-28T00:35:33Z",
+   "source": "X @Osint613",
+   "url": "https://x.com/Osint613/status/2137346683415454070",
+   "headline": "LEBANON: What we know so far about tonight’s explosions in Beirut. At approximately 1:21 a.m. local time, 3 powerful explosions rocked the Hay al Madi neighborhood of Dahiyeh, Hezbollah’s stronghold in southern Beirut. • The first explosion reportedly hit a lower floor of a resid",
+   "impact_summary": "Explosions in Hezbollah stronghold of Beirut escalate Middle East tensions, a risk factor for oil and risk assets.",
+   "tickers": [],
+   "category": "geopolitics",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_6aa833c933b3bfc8",
+   "published_at": "2026-12-27T23:55:54Z",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
+   "headline": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
+   "impact_summary": "Japan factory output gains modestly as AI-demand concerns build, a read-through for global chip/capex cycle.",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_2d2573796ccbf3f0",
+   "published_at": "2026-12-27T22:38:57Z",
+   "source": "FT",
+   "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+   "headline": "US builds up military presence near Cuba as speculation of strike mounts",
+   "impact_summary": "US military buildup near Cuba raises geopolitical risk-off tail risk and potential oil/defense market impact.",
+   "tickers": [],
+   "category": "geopolitics",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_38b61d433f2f5209",
+   "published_at": "2026-12-27T22:26:04Z",
+   "source": "X @DeItaone",
+   "url": "https://x.com/DeItaone/status/2137314096106160473",
+   "headline": "U.S. LAWMAKERS WARN TRUMP AGAINST MILITARY STRIKES ON CUBA Democrats and several Republicans are warning President Trump against attacking Cuba, arguing military action would require congressional approval, Reuters reports. The warnings follow the sighting of a U.S. Navy warship ",
+   "impact_summary": "Bipartisan lawmaker pushback on unilateral Cuba strikes tempers near-term escalation risk for markets.",
+   "tickers": [],
+   "category": "geopolitics",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_4bc3c9fa96f6d01a",
+   "published_at": "2026-12-27T17:03:44Z",
+   "source": "FT",
+   "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+   "headline": "Kremlin’s war against Ukraine spills across borders",
+   "impact_summary": "Russia's war against Ukraine spreading across borders raises European security and macro risk.",
+   "tickers": [],
+   "category": "geopolitics",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_883f92942d4f07ec",
+   "published_at": "2026-12-27T15:37:27Z",
+   "source": "FT",
+   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+   "impact_summary": "Israel killing of Hezbollah commander and domestic protests add to Middle East instability risk.",
+   "tickers": [],
+   "category": "geopolitics",
+   "sentiment": "bearish"
+  },
+  {
+   "id": "news_f477220c9d9601b8",
+   "published_at": "2026-12-23T00:00:00Z",
+   "source": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/form4.xml",
+   "headline": "Form 4 Dec 23: Jennifer Newstead (SVP, GC and Government Affairs) sold 2,480 shares at $345.04 ($856K) under a 10b5-1 plan",
+   "impact_summary": "Open-market insider trade reported on SEC Form 4.",
+   "tickers": [
+    "AAPL"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_c782172e3c05585f",
+   "published_at": "2026-12-23T00:00:00Z",
+   "source": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/form4.xml",
+   "headline": "Form 4 Dec 23: Yoram Rubanenko (Executive Vice President) sold 2,473 shares at $1,043.20 ($2.6M)",
+   "impact_summary": "Open-market insider trade reported on SEC Form 4.",
+   "tickers": [
+    "COST"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_614576d08870dcef",
+   "published_at": "2026-12-23T00:00:00Z",
+   "source": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+   "headline": "Form 4 Dec 23: Javier Olivan (Chief Operating Officer) sold 1,466 shares at $725.00 ($1.1M) under a 10b5-1 plan",
+   "impact_summary": "Open-market insider trade reported on SEC Form 4.",
+   "tickers": [
+    "META"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_a92e304b07f421bf",
+   "published_at": "2026-12-23T00:00:00Z",
+   "source": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/primarydocument.xml",
+   "headline": "Form 4 Dec 23: Maryann Wright (Director) sold 5,000 shares at $783.24 ($3.9M)",
+   "impact_summary": "Open-market insider trade reported on SEC Form 4.",
+   "tickers": [
+    "MU"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  },
+  {
+   "id": "news_66165752e4e3fe03",
+   "published_at": "2026-12-22T00:00:00Z",
+   "source": "SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/form4-12222026_051259.xml",
+   "headline": "Form 4 Dec 22: Cory J Reed (Pres, Life Sol Cust Sup & S.M.) sold 18,789 shares at $622.03 ($11.7M) under a 10b5-1 plan",
+   "impact_summary": "Open-market insider trade reported on SEC Form 4.",
+   "tickers": [
+    "DE"
+   ],
+   "category": "ticker",
+   "sentiment": "neutral"
+  }
+ ],
+ "upcoming_events": [],
+ "kalshi_odds": [
+  {
+   "kind": "fomc_decision",
+   "series": "KXFEDDECISION",
+   "event": "KXFEDDECISION-27JAN",
+   "text": "Kalshi: Fed decision in Jan 2027 — Hike 25bps 89%",
+   "close": "2027-01-27T18:59:00Z",
+   "url": "https://kalshi.com/markets/kxfeddecision"
+  },
+  {
+   "kind": "cpi",
+   "series": "KXCPIYOY",
+   "event": "KXCPIYOY-26DEC",
+   "text": "Kalshi: CPI YoY in December — ≈36% on “Above 3.3%”",
+   "close": "2027-01-13T13:29:00Z",
+   "url": "https://kalshi.com/markets/kxcpiyoy"
+  },
+  {
+   "kind": "core_pce",
+   "series": "KXPCECORE",
+   "event": "KXPCECORE-26DEC",
+   "text": "Kalshi: How much will core PCE increase in Dec 2026 — ≈50% on “Above 0.2%”",
+   "close": "2027-01-28T13:25:00Z",
+   "url": "https://kalshi.com/markets/kxpcecore"
+  },
+  {
+   "kind": "nfp",
+   "series": "KXPAYROLLS",
+   "event": "KXPAYROLLS-26DEC",
+   "text": "Kalshi: Jobs numbers in Dec 2026 — ≈54% on “Above 75,000”",
+   "close": "2027-01-08T13:29:00Z",
+   "url": "https://kalshi.com/markets/kxpayrolls"
+  },
+  {
+   "kind": "gdp",
+   "series": "KXGDP",
+   "event": "KXGDP-27JAN28",
+   "text": "Kalshi: US real GDP growth in Q4 2026 — ≈49% on “Above 1.5%”",
+   "close": "2027-01-28T13:29:00Z",
+   "url": "https://kalshi.com/markets/kxgdp"
+  },
+  {
+   "kind": "recession",
+   "series": "KXRECSSNBER",
+   "event": "KXRECSSNBER-26",
+   "text": "Kalshi: Recession this year — 1%",
+   "close": "2027-01-31T13:25:00Z",
+   "url": "https://kalshi.com/markets/kxrecssnber"
+  }
+ ],
+ "sources": [
+  {
+   "source": "kalshi_macro",
+   "status": "ok",
+   "detail": "6 lines",
+   "items": 0,
+   "facts": 0,
+   "odds": 6
+  },
+  {
+   "source": "ft_markets",
+   "status": "ok",
+   "detail": "10 items in 72h",
+   "items": 10,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "ft_companies",
+   "status": "ok",
+   "detail": "25 items in 72h",
+   "items": 25,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "ft_us_economy",
+   "status": "ok",
+   "detail": "4 items in 72h",
+   "items": 4,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "ft_world",
+   "status": "ok",
+   "detail": "25 items in 72h",
+   "items": 25,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "yahoo_ticker_rss",
+   "status": "off",
+   "detail": "not in this mode"
+  },
+  {
+   "source": "yahoo_earnings",
+   "status": "off",
+   "detail": "not in this mode"
+  },
+  {
+   "source": "sec_8k",
+   "status": "off",
+   "detail": "not in this mode"
+  },
+  {
+   "source": "shock_prices",
+   "status": "ok",
+   "detail": "fired: none",
+   "items": 0,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "sec_live",
+   "status": "ok",
+   "detail": "52 names · 2 8-K facts · 29 insider buys/sells (0 Form 4 fetched, 92 cached)",
+   "items": 0,
+   "facts": 31,
+   "odds": 0
+  },
+  {
+   "source": "institutional_rss",
+   "status": "ok",
+   "detail": "4/4 feeds · 41 stories (0 duplicate stories dropped)",
+   "items": 41,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "wire_rss",
+   "status": "ok",
+   "detail": "0 of 24 releases name a book company",
+   "items": 0,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "x_wire",
+   "status": "ok",
+   "detail": "9 posts from live_x_feed.json · dropped 1 not_a_shock",
+   "items": 9,
+   "facts": 0,
+   "odds": 0
+  },
+  {
+   "source": "bloomberg_markets",
+   "status": "ok",
+   "detail": "19 items in 72h",
+   "items": 19
+  },
+  {
+   "source": "bloomberg_economics",
+   "status": "ok",
+   "detail": "4 items in 72h",
+   "items": 4
+  },
+  {
+   "source": "bloomberg_technology",
+   "status": "ok",
+   "detail": "9 items in 72h",
+   "items": 9
+  },
+  {
+   "source": "ft_home",
+   "status": "ok",
+   "detail": "9 items in 72h",
+   "items": 9
+  }
+ ],
+ "seal_results": [],
+ "grade_results": [],
+ "sec_activity": {
+  "AAPL": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-23",
+     "text": "Form 4 Dec 23: Jennifer Newstead (SVP, GC and Government Affairs) sold 2,480 shares at $345.04 ($856K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/form4.xml",
+     "side": "sell",
+     "shares": 2480.0,
+     "avg_price": 345.04,
+     "value": 855699.2
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Ben Borders (Principal Accounting Officer) sold 114 shares at $326.64 ($37K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml",
+     "side": "sell",
+     "shares": 114.0,
+     "avg_price": 326.64,
+     "value": 37236.96
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Jennifer Newstead (SVP, GC and Government Affairs) sold 2,398 shares at $332.42 ($797K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml",
+     "side": "sell",
+     "shares": 2398.0,
+     "avg_price": 332.42,
+     "value": 797143.16
+    }
+   ]
+  },
+  "ABT": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Daniel Gesua Sive Salvadori (EVP AND GROUP PRESIDENT) sold 37,795 shares at $103.70 ($3.9M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000014/form4-12162026_101232.xml",
+     "side": "sell",
+     "shares": 37795.0,
+     "avg_price": 103.70000000000002,
+     "value": 3919341.5
+    }
+   ]
+  },
+  "ADBE": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Shantanu Narayen (Director) sold 100,000 shares at $198.45 ($19.8M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/wk-form4_1797547182.xml",
+     "side": "sell",
+     "shares": 100000.0,
+     "avg_price": 198.454740754,
+     "value": 19845474.08
+    }
+   ]
+  },
+  "AMD": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Lisa T Su (Chair, President & CEO) sold 40,000 shares at $410.88 ($16.4M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/wk-form4_1797542491.xml",
+     "side": "sell",
+     "shares": 40000.0,
+     "avg_price": 410.87606,
+     "value": 16435042.4
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Forrest Eugene Norrod (EVP,Networking & Systems Strat) sold 10,000 shares at $416.53 ($4.2M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/wk-form4_1797542349.xml",
+     "side": "sell",
+     "shares": 10000.0,
+     "avg_price": 416.53042,
+     "value": 4165304.2
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Form 4 Dec 15: Paul Darren Grasby (EVP & CSO) sold 7,500 shares at $422.79 ($3.2M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/wk-form4_1797369095.xml",
+     "side": "sell",
+     "shares": 7500.0,
+     "avg_price": 422.79,
+     "value": 3170925.0
+    }
+   ]
+  },
+  "AMGN": {
+   "8k": [
+    {
+     "date": "2026-12-21",
+     "text": "8-K Dec 21: material agreement (Item 1.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-20261219.htm"
+    }
+   ],
+   "insider": []
+  },
+  "COST": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-23",
+     "text": "Form 4 Dec 23: Yoram Rubanenko (Executive Vice President) sold 2,473 shares at $1,043.20 ($2.6M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/form4.xml",
+     "side": "sell",
+     "shares": 2473.087,
+     "avg_price": 1043.2,
+     "value": 2579924.36
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Javier Polit (Executive Vice President) sold 865 shares at $1,021.28 ($883K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/form4.xml",
+     "side": "sell",
+     "shares": 865.0,
+     "avg_price": 1021.28,
+     "value": 883407.2
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Tiffany Marie Barbre sold 1,202 shares at $1,034.58 ($1.2M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/form4.xml",
+     "side": "sell",
+     "shares": 1201.69,
+     "avg_price": 1034.5805,
+     "value": 1243245.04
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Gary Millerchip (Executive Vice President) sold 1,982 shares at $1,037.54 ($2.1M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/form4.xml",
+     "side": "sell",
+     "shares": 1981.709,
+     "avg_price": 1037.535,
+     "value": 2056092.45
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Pierre Riel (Executive Vice President) sold 3,833 shares at $1,036.95 ($4.0M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/form4.xml",
+     "side": "sell",
+     "shares": 3833.0,
+     "avg_price": 1036.95,
+     "value": 3974629.35
+    }
+   ]
+  },
+  "DE": {
+   "8k": [
+    {
+     "date": "2026-12-21",
+     "text": "8-K Dec 21: other material event (Item 8.01)",
+     "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926139614/de-20261221x8k.htm"
+    }
+   ],
+   "insider": [
+    {
+     "date": "2026-12-22",
+     "text": "Form 4 Dec 22: Cory J Reed (Pres, Life Sol Cust Sup & S.M.) sold 18,789 shares at $622.03 ($11.7M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/form4-12222026_051259.xml",
+     "side": "sell",
+     "shares": 18789.0,
+     "avg_price": 622.0299999999999,
+     "value": 11687321.67
+    }
+   ]
+  },
+  "DIS": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Sonia L Coleman (Sr. EVP & Chief People Officer) sold 3,429 shares at $125.40 ($430K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080171/wk-form4_1797548727.xml",
+     "side": "sell",
+     "shares": 3429.0,
+     "avg_price": 125.4,
+     "value": 429996.6
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Brent Woodford (EVP, Control, Fin Plan & Tax) sold 2,000 shares at $134.22 ($268K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026080156/wk-form4_1797548004.xml",
+     "side": "sell",
+     "shares": 2000.0,
+     "avg_price": 134.22,
+     "value": 268440.0
+    }
+   ]
+  },
+  "GILD": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Sciences, Inc. Gilead (10% owner) sold 5,896,226 shares at $14.59 ($86.0M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000112329226001696/form4.xml",
+     "side": "sell",
+     "shares": 5896226.0,
+     "avg_price": 14.59,
+     "value": 86025937.34
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Johanna Mercier (Chief Comm & Corp Aff Officer) sold 3,000 shares at $157.61 ($473K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000178213526000041/wk-form4_1797461825.xml",
+     "side": "sell",
+     "shares": 3000.0,
+     "avg_price": 157.6094061,
+     "value": 472828.22
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Andrew D Dickinson (Chief Financial Officer) sold 4,000 shares at $155.89 ($624K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000131020426000039/wk-form4_1797461656.xml",
+     "side": "sell",
+     "shares": 4000.0,
+     "avg_price": 155.89405,
+     "value": 623576.2
+    }
+   ]
+  },
+  "HLT": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Laura Fuentes (See Remarks) sold 5,500 shares at $362.94 ($2.0M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585689/000182736926000010/wk-form4_1797466096.xml",
+     "side": "sell",
+     "shares": 5500.0,
+     "avg_price": 362.94,
+     "value": 1996170.0
+    }
+   ]
+  },
+  "META": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-23",
+     "text": "Form 4 Dec 23: Javier Olivan (Chief Operating Officer) sold 1,466 shares at $725.00 ($1.1M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml",
+     "side": "sell",
+     "shares": 1466.0,
+     "avg_price": 725.0,
+     "value": 1062850.0
+    },
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Javier Olivan (Chief Operating Officer) sold 1,466 shares at $686.82 ($1.0M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+     "side": "sell",
+     "shares": 1466.0,
+     "avg_price": 686.82,
+     "value": 1006878.12
+    }
+   ]
+  },
+  "MU": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-23",
+     "text": "Form 4 Dec 23: Maryann Wright (Director) sold 5,000 shares at $783.24 ($3.9M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/primarydocument.xml",
+     "side": "sell",
+     "shares": 5000.0,
+     "avg_price": 783.237,
+     "value": 3916185.0
+    }
+   ]
+  },
+  "NVDA": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-16",
+     "text": "Form 4 Dec 16: Timothy S. Teter (EVP, General Counsel and Sec) sold 30,463 shares at $128.53 ($3.9M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "side": "sell",
+     "shares": 30463.0,
+     "avg_price": 128.52887040672292,
+     "value": 3915374.98
+    }
+   ]
+  },
+  "PLTR": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-21",
+     "text": "Form 4 Dec 21: David A. Glazer (See Remarks) sold 9,000 shares at $187.12 ($1.7M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/wk-form4_1797901421.xml",
+     "side": "sell",
+     "shares": 9000.0,
+     "avg_price": 187.12,
+     "value": 1684080.0
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Form 4 Dec 17: Alexander D. Moore (Director) sold 16,000 shares at $179.15 ($2.9M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/wk-form4_1797555703.xml",
+     "side": "sell",
+     "shares": 16000.0,
+     "avg_price": 179.15488520625001,
+     "value": 2866478.16
+    }
+   ]
+  },
+  "SYY": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-18",
+     "text": "Form 4 Dec 18: Atlantic Holdings Limited Ki (10% owner) sold 66,725,133 shares at $75.67 ($5049.1M)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2134688/000114036126048884/form4.xml",
+     "side": "sell",
+     "shares": 66725133.0,
+     "avg_price": 75.67,
+     "value": 5049090814.11
+    }
+   ]
+  },
+  "WMT": {
+   "8k": [],
+   "insider": [
+    {
+     "date": "2026-12-18",
+     "text": "Form 4 Dec 18: Christopher James Nicholas (Executive Vice President) sold 2,900 shares at $118.57 ($344K) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/wk-form4_1797632477.xml",
+     "side": "sell",
+     "shares": 2900.0,
+     "avg_price": 118.5703,
+     "value": 343853.87
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Form 4 Dec 18: John R. Furner (President & CEO) sold 13,125 shares at $118.57 ($1.6M) under a 10b5-1 plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000169673726000024/wk-form4_1797632469.xml",
+     "side": "sell",
+     "shares": 13125.0,
+     "avg_price": 118.5656,
+     "value": 1556173.5
+    }
+   ]
+  }
+ },
+ "macro_sources": [],
+ "versions": {
+  "macro": "macro-pred-1.0.0",
+  "news": "news-desk-1.0.0"
+ }
+}

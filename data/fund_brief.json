@@ -1,0 +1,4492 @@
+{
+ "generated_at": "2026-12-28T06:53:58Z",
+ "authority": "pm_desk_live",
+ "horizon": "long_term",
+ "version": "pm-desk-1.0.0",
+ "mode": "intraday",
+ "policy": "PM desk calls drive the Buy / Soon / Close lists (Nik decision 1B, 2026-12-22). Unvalidated; graded going forward. The sealed record (prospective.sqlite, contracts) is unchanged and the engine label is kept as engine_list.",
+ "lists": {
+  "BUY": [
+   "LMT",
+   "ABBV",
+   "GILD",
+   "BMY",
+   "T"
+  ],
+  "SOON": [
+   "EW",
+   "NVDA",
+   "ADBE",
+   "CL",
+   "MU",
+   "TMUS",
+   "JPM",
+   "AMD",
+   "DIS",
+   "GOOGL",
+   "MDLZ",
+   "META",
+   "NKE"
+  ],
+  "CLOSE": [
+   "JNJ",
+   "PEP",
+   "PG"
+  ],
+  "AVOID": [
+   "MRK",
+   "MRNA",
+   "KO",
+   "LOW",
+   "AAPL",
+   "COST",
+   "GIS",
+   "HON",
+   "LIN",
+   "WDC",
+   "WMT",
+   "PLTR",
+   "ABT",
+   "AMGN",
+   "C",
+   "CAT",
+   "CMI",
+   "CSCO",
+   "DE",
+   "HD",
+   "ITW",
+   "MCD",
+   "MSFT",
+   "SHW",
+   "SYY",
+   "TMO",
+   "UNP",
+   "UPS",
+   "VZ",
+   "HLT",
+   "ORLY"
+  ]
+ },
+ "counts": {
+  "BUY": 5,
+  "SOON": 13,
+  "CLOSE": 3,
+  "AVOID": 31
+ },
+ "pm": {
+  "calls": 2,
+  "errors": [],
+  "model": "claude-sonnet-5",
+  "from_model": 52,
+  "stability": {
+   "version": "pm-stability-1.0.0",
+   "held_back": 4,
+   "changed": 0,
+   "new": 0,
+   "confirmed": 48,
+   "guard_forced": 0
+  }
+ },
+ "sources": {
+  "book_as_of": "2026-12-27",
+  "papers": {
+   "calls": 0,
+   "cached": 52,
+   "fresh": 0,
+   "queued": 0,
+   "errors": [],
+   "no_filings": 0
+  },
+  "paper_book": true,
+  "model": "claude-sonnet-5",
+  "model_available": true
+ },
+ "tickers": {
+  "AAPL": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "A chunk of this year's margin beat came from one-time tariff refunds that likely won't repeat, and component cost inflation is set to intensify — the easy part of the story is behind it.",
+   "papers_brief": {
+    "headline": "FY26 record year: revenue +15%, margin to 48.8%, but ~1pt of the margin beat and $0.05 of EPS came from tariff refunds that may not repeat",
+    "bullets": [
+     "FY26 revenue hit an all-time high of $478.8B, up 15% y/y (accelerating from +6% in FY25), with gains across iPhone, Services and Mac in every region.",
+     "Total gross margin expanded to 48.8% (from 46.9% FY25, 46.2% FY24); Services margin hit 76.2% on ad/cloud mix shift, Products margin rose to 39.3% helped by tariff refunds.",
+     "Q4 (Sept quarter) set records: $114.5B revenue (+12%), EPS $2.10 (+14%); company flagged ~1pt of gross margin and $0.05 of EPS came from tariff refunds, a non-recurring item.",
+     "R&D spend jumped 32% to $45.8B (10% of sales vs 8% prior year) on AI infrastructure and headcount - a step-up in investment intensity to track for payoff.",
+     "Q4 operating cash flow $28B, $28B returned to shareholders; $136.9B cash/securities on balance sheet; filings show no detail on current buyback pace or share count trend."
+    ],
+    "risks": [
+     "Company itself says memory/storage component cost inflation is expected to intensify, a headwind to the margin-expansion story going forward.",
+     "Tariff situation remains unsettled (Section 232 semiconductor probe, Section 301 actions, Supreme Court IEEPA ruling) - refunds booked this year could reverse or not recur.",
+     "Excerpts contain no buyback/share-count data, so the 'shrinking share count' support for per-share FCF growth cannot be verified from this filing."
+    ],
+    "filings_used": [
+     "10-K 2026-11-03",
+     "8-K 2026-11-09",
+     "8-K 2026-11-02"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 75,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "478.8",
+     "45.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Apple",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 75.0,
+    "valuation": 50.0,
+    "technical": 81.5,
+    "news_macro": 50.0,
+    "composite": 66.3
+   },
+   "technicals": {
+    "price": 345.67,
+    "regime": "above_200d",
+    "ma50": 345.69,
+    "ma200": 312.31,
+    "pct_vs_200d": 0.1068,
+    "ret_12m": 0.2692,
+    "from_52w_high": -0.042,
+    "stop": 322.49,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.49,
+    "expected_target": 176.3,
+    "base_target": 131.31,
+    "outside_model_range": true
+   },
+   "news": [
+    "Open-market insider trade reported on SEC Form 4."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 66.3,
+    "anchor_price": 345.67,
+    "anchor_stop": 322.49,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-K 2026-11-03",
+     "8-K 2026-11-09",
+     "8-K 2026-11-02"
+    ],
+    "seen_filings": [
+     "0001140361-26-048647",
+     "0001140361-26-048649",
+     "0001140361-26-049485"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "ABBV": {
+   "pm_call": "BUY",
+   "conviction": 82,
+   "pm_summary": "Skyrizi and Rinvoq are growing fast enough to more than offset the Humira patent cliff, and the stock still looks cheap versus its scenario-weighted value.",
+   "papers_brief": {
+    "headline": "Skyrizi/Rinvoq growth is swamping Humira's decline — revenue accelerated to +11% with margins expanding, not eroding",
+    "bullets": [
+     "9-month 2026 revenue $49.4B, up 10.9% reported (+10.1% constant currency); Q3 alone accelerated to +10.3%/+10.5% cc — no sign of the deceleration the bear thesis flags",
+     "Immunology engine is rotating, not eroding: Skyrizi +25% and Rinvoq +23% (9mo) more than offset Humira's continued LOE slide (-36% 9mo, -31% Q3)",
+     "Gross margin expanded to 74% (9mo) from 69% a year ago; 9mo operating earnings $16.7B, diluted EPS $4.79, operating cash flow $14.9B — FCF generation looks intact, not weakening",
+     "New growth legs broadening out: Vraylar +17%, Botox Therapeutic +12%, Qulipta +39%, Elahere +23%, Vyalev >100% (all 9mo cc) — diversification beyond immunology is working",
+     "Policy overhang eased: court vacated CMS's Botox Medicare price-negotiation selection (pending govt appeal); Jan-2026 voluntary deal gives 3-yr tariff/price-mandate exemption in exchange for $100B US R&D/capex pledge"
+    ],
+    "risks": [
+     "Imbruvica revenue down 36% (9mo) — a second major LOE headwind beyond Humira that could pressure the 'all other' revenue bucket further",
+     "GAAP P/E of 120 is inflated by $5.1B intangible amortization and $4.7B contingent-consideration fair-value charges (9mo) — headline earnings are not a clean read on cash economics",
+     "Botox Medicare price-negotiation ruling is still subject to government appeal; an adverse outcome would reinstate 2028 price-setting risk on a key aesthetics/therapeutic brand"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-03",
+     "8-K 2026-11-02",
+     "8-K 2026-10-30"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 68,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "AbbVie",
+   "sector": "Health Care",
+   "engine_list": "unclear",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 68.0,
+    "valuation": 100.0,
+    "technical": 82.0,
+    "news_macro": 50.0,
+    "composite": 78.6
+   },
+   "technicals": {
+    "price": 292.62,
+    "regime": "above_200d",
+    "ma50": 289.07,
+    "ma200": 249.44,
+    "pct_vs_200d": 0.1731,
+    "ret_12m": 0.279,
+    "from_52w_high": -0.0342,
+    "stop": 280.32,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.5094,
+    "expected_target": 441.69,
+    "base_target": 356.99,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "BUY",
+    "anchor_conviction": 82,
+    "anchor_composite": 78.6,
+    "anchor_price": 292.62,
+    "anchor_stop": 280.32,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-03",
+     "8-K 2026-11-02",
+     "8-K 2026-10-30"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "ABT": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Integration costs from the Exact Sciences deal are squeezing margins faster than sales are growing, and the modest valuation upside doesn't compensate for that uncertainty.",
+   "papers_brief": {
+    "headline": "Abbott's top line is accelerating on the Exact Sciences deal, but gross margin is compressing and integration costs are hitting SG&A hard",
+    "bullets": [
+     "Q3 net sales +14.5% reported (+14.8% ex-FX) to $13.0B; 9-month sales +11.9% to $36.8B, with ~$2.0B of that from the Exact Sciences (Cancer Diagnostics) acquisition closed March 23, 2026.",
+     "Gross margin fell to 50.3% in Q3 (vs 51.7% a year ago) and 51.7% for 9 months (vs 52.4%) — company attributes this to Exact Sciences intangible amortization plus higher costs/FX, not just mix.",
+     "SG&A jumped 39.8% in Q3 to $4.3B (+30.7% to $12.0B YTD) on Exact Sciences integration costs and legal settlement charges; R&D up 20.1% to $920M — real near-term margin drag.",
+     "Core device franchise still strong: CGM sales $6.2B YTD (+8.3% organic) vs $5.6B last year; Electrophysiology +13.8%, Rhythm Management +10.6%, Heart Failure +8.9% — organic demand intact outside diagnostics.",
+     "Soft spots: Nutritional Products -2.1% organic YTD on lower adult/pediatric volumes; Rapid/Molecular Diagnostics -5.4% on weak respiratory test demand; Core Lab facing continued China headwinds."
+    ],
+    "risks": [
+     "Gross margin decline (51.7%→50.3% Q3 y/y) tied to acquisition amortization and cost inflation is the exact pattern the thesis flags as a threat to durable profitability.",
+     "SG&A and R&D growing faster than sales (+39.8% and +20.1% in Q3) on integration costs and legal charges could keep operating leverage negative longer than expected.",
+     "Legacy diagnostics weakness (Rapid/Molecular -5.4%, China softness) and Nutritional declines show underlying demand issues beyond FX or one-time items."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-16"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "36.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Abbott Laboratories",
+   "sector": "Health Care",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 72.9,
+    "technical": 61.4,
+    "news_macro": 50.0,
+    "composite": 62.4
+   },
+   "technicals": {
+    "price": 108.03,
+    "regime": "above_200d",
+    "ma50": 105.87,
+    "ma200": 100.58,
+    "pct_vs_200d": 0.074,
+    "ret_12m": -0.1326,
+    "from_52w_high": -0.1655,
+    "stop": 101.0,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.2293,
+    "expected_target": 132.81,
+    "base_target": 116.59,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 62.4,
+    "anchor_price": 108.03,
+    "anchor_stop": 101.0,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-16"
+    ],
+    "seen_filings": [
+     "0001620564-26-000014"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "ADBE": {
+   "pm_call": "SOON",
+   "conviction": 55,
+   "pm_summary": "Fundamentals are genuinely strong (record revenue and cash flow) and the stock looks deeply undervalued, but it's in a steep downtrend — we want to see the selling stop first.",
+   "papers_brief": {
+    "headline": "Adobe posted record FY26 revenue, cash flow and EPS; growth and margins still intact despite stock down 44% from highs",
+    "bullets": [
+     "FY26 revenue $26.64B, up 12% y/y (11% cc); Q4 revenue $6.87B, up 11% y/y - no sign of the deceleration bear case needs",
+     "Operating cash flow hit record $10.45B for FY26; FY27 guide is ~$11B, implying continued growth not decline",
+     "ARR exiting FY26 was $28.10B, up 9.5% y/y; Creative & Marketing subscription revenue grew 12-13% in Q4 and FY26",
+     "AI-first revenue more than tripled to over $450M but remains small (~1.7%) vs total revenue of $26.64B",
+     "Repurchased 34.2M shares in FY26; stock trades at P/E 11x and P/FCF 8x despite 89.3% gross margin and 61.3% ROE - valuation looks disconnected from fundamentals shown here"
+    ],
+    "risks": [
+     "Core Creativity subsegment growth is decelerating (9% FY26, just 6% in Q4) even as Productivity/CXO accelerate - mix shift to watch",
+     "Risk factors explicitly flag intensifying AI-native competitors that could out-innovate Adobe's core creative/document tools",
+     "Segment reporting is being restructured for FY27 (Creativity/Productivity/CXO), reducing comparability of historical growth trends"
+    ],
+    "filings_used": [
+     "10-Q 2026-09-22",
+     "8-K 2026-12-09"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 78,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "1.7"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Adobe",
+   "sector": "Information Technology",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 78.0,
+    "valuation": 100.0,
+    "technical": 12.0,
+    "news_macro": 50.0,
+    "composite": 68.6
+   },
+   "technicals": {
+    "price": 209.3,
+    "regime": "below_200d",
+    "ma50": 230.8,
+    "ma200": 240.44,
+    "pct_vs_200d": -0.1295,
+    "ret_12m": -0.4061,
+    "from_52w_high": -0.4132,
+    "stop": 191.17,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 1.5383,
+    "expected_target": 531.26,
+    "base_target": 397.37,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 55,
+    "anchor_composite": 68.6,
+    "anchor_price": 209.3,
+    "anchor_stop": 191.17,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-09-22",
+     "8-K 2026-12-09"
+    ],
+    "seen_filings": [
+     "0000796343-26-000185"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "AMD": {
+   "pm_call": "SOON",
+   "conviction": 50,
+   "pm_summary": "Data center demand reaccelerated impressively, but the stock is already up 124% over the past year and richly valued — better to wait for a pullback than chase here.",
+   "papers_brief": {
+    "headline": "AMD's Q3 reaccelerated hard: revenue +45% YoY on Data Center/MI450 demand, with margins expanding, not compressing as the bear case assumed.",
+    "bullets": [
+     "Q3 FY26 revenue $13.4B, +45% YoY (vs 34.3% trailing annual growth in metrics) - Data Center segment revenue more than doubled to $8.5B from $4.3B on EPYC and new Instinct MI450 launch.",
+     "Gross margin expanded to 54% from 52% YoY on favorable mix toward Data Center; operating income more than doubled to $2.8B from $1.3B, net income $2.4B vs $1.2B.",
+     "Balance sheet built up: cash/ST investments rose to $15.8B from $10.6B, with $6.5B operating cash flow in nine months, but buybacks were only $221M despite that cash generation.",
+     "Capital allocation pivoting to AI buildout: issued $4.75B in new senior notes, repaid $875M maturing notes, and signed deals to acquire Taalas and World Labs Technologies (closing Q4 FY26) for SI hardware/software.",
+     "Valuation is extreme relative to current profitability - metrics show P/E 189x, EV/EBIT 222x, and ROE of only 6.9%, so the stock is priced for sustained flawless execution."
+    ],
+    "risks": [
+     "Client and Gaming segment revenue declined on weaker semi-custom demand, showing the growth engine now depends heavily on Data Center/AI.",
+     "Company has entered cloud-capacity purchase commitments, data-center leases, and lease/debt guarantees for commercial partners - real contingent exposure if AI demand slows.",
+     "Two pending acquisitions (Taalas, World Labs) add integration risk and are not yet reflected in reported results."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-08",
+     "8-K 2026-11-20"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 70,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "8.5",
+     "222"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "AMD",
+   "sector": "Information Technology",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 70.0,
+    "valuation": 50.0,
+    "technical": 88.0,
+    "news_macro": 40.0,
+    "composite": 64.6
+   },
+   "technicals": {
+    "price": 481.1,
+    "regime": "above_200d",
+    "ma50": 485.44,
+    "ma200": 458.08,
+    "pct_vs_200d": 0.0503,
+    "ret_12m": 1.2387,
+    "from_52w_high": -0.2694,
+    "stop": 407.27,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.2863,
+    "expected_target": 618.85,
+    "base_target": 87.05,
+    "outside_model_range": true
+   },
+   "news": [
+    "Trump will let China chip export curbs become law, restricting NVDA/AMD/MU sales into China.",
+    "Japan factory output gains modestly as AI-demand concerns build, a read-through for global chip/capex cycle."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 50,
+    "anchor_composite": 64.6,
+    "anchor_price": 481.1,
+    "anchor_stop": 407.27,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-08",
+     "8-K 2026-11-20"
+    ],
+    "seen_filings": [
+     "0000002488-26-000225",
+     "0000002488-26-000229",
+     "0000002488-26-000231"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "AMGN": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Revenue growth is being propped up by volume while prices fall across the portfolio (Prolia down 45%), and expanding government pricing programs threaten to widen that erosion.",
+   "papers_brief": {
+    "headline": "Revenue growth intact (+8% Q3) but driven by volume as net prices fall; Prolia down 45% while IRA/Medicaid pricing programs expand - rich 3…",
+    "bullets": [
+     "Q3 revenue +8% YoY (9mo +7%), entirely volume-led (+10% 9mo volume) while net selling price declined - exactly the pricing-pressure dynamic the thesis rules flag.",
+     "Prolia sales fell 45% in Q3 and 37% over nine months, a sharp reversal in a major franchise, even as Repatha surged +37% Q3/+36% 9mo to offset it.",
+     "IRA Medicare price-setting now hits Enbrel (2026) and Otezla (2027); all 50 states plus DC/PR have joined the new Medicaid 'GENEROUS Model' rebate program - structural pricing headwinds are building, not fading.",
+     "Dec 2026: committed $500M upfront plus up to $200M equity (deal worth up to $7.1B with milestones) to Soufflé for early-stage siRNA delivery tech - a near-term cash outlay for a multi-year payoff.",
+     "Nov 2026: settled BMS patent suit clearing a 2028 U.S. launch path for Opdivo biosimilar ABP 206, pending FDA action - future optionality but years away from contributing."
+    ],
+    "risks": [
+     "Net selling price declines are explicit and recurring in the filing; if they widen as GENEROUS Model/MFN programs scale, operating margin (currently 24.7%) could compress.",
+     "Prolia's 45% Q3 collapse shows the kind of mature-franchise erosion that, if it spreads to other brands, could pull total revenue growth below the ~7% rate priced into the stock.",
+     "$500M+ committed to the Soufflé collaboration is an immediate FCF drag against a business already trading at 31.5x FCF, with payback dependent on an unproven delivery platform."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-21",
+     "8-K 2026-11-24"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 48,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Amgen",
+   "sector": "Health Care",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 48.0,
+    "valuation": 25.1,
+    "technical": 88.0,
+    "news_macro": 50.0,
+    "composite": 49.3
+   },
+   "technicals": {
+    "price": 476.44,
+    "regime": "above_200d",
+    "ma50": 461.92,
+    "ma200": 394.51,
+    "pct_vs_200d": 0.2077,
+    "ret_12m": 0.4373,
+    "from_52w_high": -0.0247,
+    "stop": 454.13,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.249,
+    "expected_target": 357.8,
+    "base_target": 317.36,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 49.3,
+    "anchor_price": 476.44,
+    "anchor_stop": 454.13,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-21",
+     "8-K 2026-11-24"
+    ],
+    "seen_filings": [
+     "0001193125-26-504465"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "BMY": {
+   "pm_call": "BUY",
+   "conviction": 50,
+   "pm_summary": "Revenue reaccelerated as new drugs offset older ones losing patent protection, directly challenging the bear case, even though drug-pricing reform remains a real multi-year headwind.",
+   "papers_brief": {
+    "headline": "Revenue reaccelerated to +7% in Q3 (+5% YTD) as Growth Portfolio offsets Legacy LOEs, challenging the bear-case collapse thesis",
+    "bullets": [
+     "Q3 2026 revenue $13.07B (+7% y/y), YTD $37.53B (+5%), driven by higher demand/pricing in Growth Portfolio and Eliquis, partly offset by generic erosion elsewhere",
+     "Non-GAAP EPS fell to $1.35 in Q3 (vs $1.63) on higher one-time Acquired IPRD charges and loss of diabetes royalty income, but YTD non-GAAP EPS up to $4.97 from $4.89",
+     "Pipeline/regulatory momentum: 4 approvals in 2026 (Zenbexus, Camzyos pediatric, Sotyktu PsA, Opdivo cHL) plus positive Phase III/II readouts (ALOFT-IPF, ACTION-1, QUINTESSENTIAL) and Hengrui licensing deal for 13 early-…",
+     "Targeting ~$2.0B annual cost savings by end-2027 under restructuring plan; new U.S. manufacturing investment (Houston, Whitestown IN); Dec 2026 tariff-relief deal shields pricing through Jan 2029",
+     "Valuation looks cheap vs fundamentals: P/FCF 8.89, FCF margin 26.7%, ROE 38.2%, yet stock is -18.6% off 52w high; CFO transition announced (Dillon succeeds Elkins Mar 2027) with FY26 guidance reaffirmed"
+    ],
+    "risks": [
+     "IRA pricing pressure expanding: Eliquis MFP effective Jan 2026, Pomalyst MFP Jan 2027, Orencia selected for 2028 negotiation—more products could follow",
+     "U.S. tariff-relief/no-pricing-mandate agreement runs only through Jan 2029 and could be terminated or not extended",
+     "Legacy Portfolio generic erosion continues to offset Growth Portfolio gains; EPS still pressured by one-time IPRD charges and lost diabetes royalty"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-29",
+     "8-K 2026-12-04",
+     "8-K 2026-11-23"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "13.07",
+     "37.53"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Bristol-Myers Squibb",
+   "sector": "Health Care",
+   "engine_list": "buy",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 62.0,
+    "valuation": 50.0,
+    "technical": 46.1,
+    "news_macro": 50.0,
+    "composite": 54.0
+   },
+   "technicals": {
+    "price": 56.53,
+    "regime": "below_200d",
+    "ma50": 60.55,
+    "ma200": 60.25,
+    "pct_vs_200d": -0.0617,
+    "ret_12m": 0.0415,
+    "from_52w_high": -0.1764,
+    "stop": 52.72,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 2.8416,
+    "expected_target": 217.16,
+    "base_target": 267.28,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "BUY",
+    "anchor_conviction": 50,
+    "anchor_composite": 54.0,
+    "anchor_price": 56.53,
+    "anchor_stop": 52.72,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-29",
+     "8-K 2026-12-04",
+     "8-K 2026-11-23"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "C": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Returns on equity remain stuck around 7%, well below what a bank needs to earn to justify its capital, and nothing here suggests that's about to change.",
+   "papers_brief": {
+    "headline": "Citi's ROE still stuck near 7% as it reshuffles segments again; filings provided give almost no quarter-over-quarter financial detail to ju…",
+    "bullets": [
+     "ROE of 6.7% remains far below what a bank this size needs to earn its cost of capital - a long-standing problem, not something new this quarter.",
+     "Revenue growth is modest and steady: 5.6% y/y, 4.2% 3-yr CAGR - no sign of acceleration in the excerpts provided.",
+     "Q3 10-Q shows Citi again reorganized itself: Retail Banking moved from USPB into Wealth, a new U.S. Consumer Cards segment was created, and capital (TCE) was reallocated among Services/Markets/Banking - part of the ongo…",
+     "Stock is down 25.2% from its 52-week high and trades at a modest 13.5x earnings, but the filing excerpts contain no segment results, credit costs, or capital ratios to explain the drawdown.",
+     "Dec 9 8-K: board added Charles Kaye (Warburg Pincus Chairman) to the Risk Management Committee, effective Feb 2027 - an incremental governance add, not a strategic signal."
+    ],
+    "risks": [
+     "Reported ROE of 6.7% implies Citi is still not clearing its cost of capital, a multi-year structural issue the filings don't show resolving.",
+     "FCF margin of -87% is flagged in the data but unexplained in the filings - for a bank this can be balance-sheet driven and may not be a real red flag, but it's unverified here.",
+     "No segment-level revenue, expense, or credit-cost detail was present in the excerpts, so the drivers of the 25% drawdown from highs can't be assessed from this filing set."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-05",
+     "8-K 2026-12-10",
+     "8-K 2026-11-27"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 45,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Citigroup",
+   "sector": "Financials",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 45.0,
+    "valuation": 50.0,
+    "technical": 29.0,
+    "news_macro": 50.0,
+    "composite": 43.8
+   },
+   "technicals": {
+    "price": 112.22,
+    "regime": "below_200d",
+    "ma50": 117.36,
+    "ma200": 126.85,
+    "pct_vs_200d": -0.1153,
+    "ret_12m": -0.0601,
+    "from_52w_high": -0.2416,
+    "stop": 105.16,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 43.8,
+    "anchor_price": 112.22,
+    "anchor_stop": 105.16,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-05",
+     "8-K 2026-12-10",
+     "8-K 2026-11-27"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "CAT": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "This quarter's growth spike looks like a peak, not a new trend, given management's own guidance cools sharply and China's pullback in infrastructure spending is a direct headwind.",
+   "papers_brief": {
+    "headline": "Q3 growth reaccelerated to 17% and margins jumped to 20.4%, directly contradicting both avoid-thesis triggers, but Q4 guide cools to \"moder…",
+    "bullets": [
+     "Q3 2026 sales +17% YoY to $20.7B (vs 4.3% full-year pace in metrics), broad-based: Power&Energy +18%, Construction +18%, Resource +15%",
+     "Operating margin expanded to 20.4% from 17.3% a year ago (adj. 20.6% vs 17.5%); adjusted EPS $7.20 vs $4.95, 9-month adj. EPS $20.90 vs $13.91 (+50%)",
+     "Capital return: $2.0B deployed in Q3 ($1.2B buybacks + $0.7B dividends); enterprise operating cash flow $4.4B; $7.9B cash on hand",
+     "Management cites record backlog and strong order rates: data-center-driven Power Generation demand, copper/gold strength in Resource Industries",
+     "Q4 2026 guide is \"moderate\" sales growth vs Q4 2025, with Construction flat as dealer inventories draw down ~$1.6B (vs $600M a year ago) — pace cooling from Q3's 17%"
+    ],
+    "risks": [
+     "Q4/FY guidance decelerates sharply from Q3's 17% growth, raising the question of whether this quarter was a peak rather than a new trend",
+     "Valuation is already rich (P/E ~29.8x, EV/EBIT ~26x) relative to the backward-looking 4.3%/16.5% growth-and-margin metrics the avoid thesis was built on",
+     "China construction still described as only \"moderate, off low levels\" and Middle East Oil&Gas remains challenged, limiting breadth of the acceleration"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-10-29"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 64,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Caterpillar",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 64.0,
+    "valuation": 50.0,
+    "technical": 32.5,
+    "news_macro": 40.0,
+    "composite": 51.1
+   },
+   "technicals": {
+    "price": 588.78,
+    "regime": "below_200d",
+    "ma50": 601.61,
+    "ma200": 783.56,
+    "pct_vs_200d": -0.2486,
+    "ret_12m": 0.0109,
+    "from_52w_high": -0.4515,
+    "stop": 540.53,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.4743,
+    "expected_target": 309.53,
+    "base_target": 250.4,
+    "outside_model_range": true
+   },
+   "news": [
+    "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP)."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 51.1,
+    "anchor_price": 588.78,
+    "anchor_stop": 540.53,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-10-29"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "CL": {
+   "pm_call": "SOON",
+   "conviction": 55,
+   "pm_summary": "Valuation and trend are attractive, but revenue growth has decelerated sharply to 1.4%, and we want to see that stabilize before committing new capital.",
+   "papers_brief": {
+    "headline": "CL: No new disclosed results in filings; growth deceleration to 1.4% y/y is the item to watch, not yet a thesis break",
+    "bullets": [
+     "Revenue growth decelerated sharply to 1.4% y/y, down from the 3-year CAGR of 4.3% - the earliest signal under the bear thesis, though not yet negative",
+     "Gross margin remains elevated at 60.1% and operating margin at 16.2%; no visible erosion yet versus the thesis trigger for margin compression",
+     "FCF margin still solid at 17.8% with P/FCF of 20.7x, in line with a quality staple; no sign of the cash-flow contraction the bear case requires",
+     "Stock trades at 35.3x earnings (24.8x EV/EBIT), a rich multiple for 1-4% growth, and sits only 7.1% below its 52-week high",
+     "Filing excerpts are boilerplate only: 10-Q states no material changes to risk factors, and the 8-K press release with Q3 2026 earnings detail was not included in the excerpts - no hard numbers to verify the quarter"
+    ],
+    "risks": [
+     "Revenue growth deceleration (4.3% 3yr CAGR to 1.4% y/y) could be an early signal of volume/pricing pressure flagged in the bear thesis",
+     "ROE of ~3948% reflects a near-zero equity base from buybacks/debt, not operational strength - makes return metrics unreliable for judging business quality",
+     "Actual Q3 2026 results (the attached press release) were not in the excerpts, so this brief cannot confirm whether margins or cash flow actually held up this quarter"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-30"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "35.3",
+     "24.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Colgate-Palmolive",
+   "sector": "Consumer Staples",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 100.0,
+    "technical": 78.2,
+    "news_macro": 50.0,
+    "composite": 73.8
+   },
+   "technicals": {
+    "price": 96.31,
+    "regime": "above_200d",
+    "ma50": 96.71,
+    "ma200": 90.7,
+    "pct_vs_200d": 0.0618,
+    "ret_12m": 0.2049,
+    "from_52w_high": -0.054,
+    "stop": 92.47,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.5823,
+    "expected_target": 152.39,
+    "base_target": 137.28,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 55,
+    "anchor_composite": 73.8,
+    "anchor_price": 96.31,
+    "anchor_stop": 92.47,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-30"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "CMI": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "A strong revenue quarter was undercut by management trimming full-year guidance on weak truck demand, and the stock is already in a clear downtrend.",
+   "papers_brief": {
+    "headline": "Q3 revenue inflected sharply positive (+13% YoY, record EBITDA margin 18.9%), but FY guidance trimmed on weak pickup-truck demand",
+    "bullets": [
+     "Q3 2026 sales $9.4B (+13% YoY); net income $1.14B vs $536M; diluted EPS $8.25 vs $3.86 (prior year included $240M Accelera impairment/write-down).",
+     "EBITDA record 18.9% of sales vs 14.3% a year ago; Engine segment sales +20% (EBITDA 13.5% vs 10.0%), Components +23% (EBITDA 14.3% vs 12.5%).",
+     "FY2026 guidance cut to ~10% revenue growth (from 10-13%) and ~18.2% EBITDA margin, citing North America pickup-truck demand weakness persisting through year-end.",
+     "Capital returns strong: quarterly dividend raised 10% to $2.20 (17th straight year of increases), $661M returned to shareholders in Q3, target of 50% of operating cash flow returned to shareholders.",
+     "Filings don't disclose FCF conversion or R&D spend this quarter, so thesis rules on FCF-to-1x and R&D intensity can't be checked from these excerpts."
+    ],
+    "risks": [
+     "North America pickup-truck orders weakening and expected to persist through year-end, offsetting heavy-duty truck strength.",
+     "Growth increasingly leveraged to power-generation/data-center buildout cycle; a slowdown in AI-driven capex would hit a key growth driver.",
+     "Accelera (EV/battery) segment booked $240M of non-cash charges last year, showing the energy-transition bet remains costly and unproven."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-05",
+     "8-K 2026-11-05"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 60,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Cummins",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 60.0,
+    "valuation": 17.3,
+    "technical": 26.1,
+    "news_macro": 40.0,
+    "composite": 38.4
+   },
+   "technicals": {
+    "price": 456.52,
+    "regime": "below_200d",
+    "ma50": 462.21,
+    "ma200": 576.84,
+    "pct_vs_200d": -0.2086,
+    "ret_12m": -0.1171,
+    "from_52w_high": -0.3812,
+    "stop": 413.86,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.3273,
+    "expected_target": 307.08,
+    "base_target": 274.07,
+    "outside_model_range": false
+   },
+   "news": [
+    "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP)."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 38.4,
+    "anchor_price": 456.52,
+    "anchor_stop": 413.86,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-05",
+     "8-K 2026-11-05"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "COST": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "A great retailer, but at roughly 50 times earnings for 10-13% growth, this quarter's beat (boosted by a one-time tariff refund) doesn't close the valuation gap.",
+   "papers_brief": {
+    "headline": "COST: Q1 FY27 sales/EPS beat headline numbers, but growth still nowhere near what the stock's 50x P/E demands",
+    "bullets": [
+     "Q1 FY27 (12 wks): net sales +12.7% to $74.36B; total-company comps +11.0% (ex-gas/FX +7.7%); net income +25.6% to $2,514M; diluted EPS $5.66 vs $4.50",
+     "EPS growth is flattered by one-time items: $56M SBC tax benefit, $153M tax benefit tied to the special dividend, and $0.26/share from IEEPA tariff refunds - core run-rate is softer",
+     "Valuation is stretched: P/E 49.8x, EV/EBIT 37.9x, P/FCF 49.0x against a 3.9% operating margin and 3.1% FCF margin; trailing annual revenue growth is 10.1% (3yr CAGR 7.8%)",
+     "Thesis requires acceleration toward ~24% revenue growth, material margin expansion above 3.77%, and ~27% FCF growth - none of that shows up here; Q1's 12.7% is an improvement but far short",
+     "Warehouse count reached 951 globally with steady unit adds; digitally-enabled sales +19.6%, membership/traffic trends remain healthy but incremental, not transformative"
+    ],
+    "risks": [
+     "Tariff refund benefit this quarter ($0.26/share) is non-recurring; any new tariff actions would instead raise merchandise costs going forward",
+     "Stock is priced at ~50x earnings for a business growing sales ~10-13%; a comp-sales slowdown or margin disappointment could trigger a sharp multiple reset",
+     "This quarter's EPS beat leans heavily on one-time tax/dividend items (~$209M combined); y/y comparisons get tougher once these roll off"
+    ],
+    "filings_used": [
+     "10-Q 2026-12-16",
+     "8-K 2026-12-10"
+    ],
+    "thesis_status": "broken",
+    "stance": "negative",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "25.6",
+     "209"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Costco",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 35.0,
+    "valuation": 12.3,
+    "technical": 79.5,
+    "news_macro": 50.0,
+    "composite": 38.6
+   },
+   "technicals": {
+    "price": 1051.81,
+    "regime": "above_200d",
+    "ma50": 1052.51,
+    "ma200": 986.91,
+    "pct_vs_200d": 0.0658,
+    "ret_12m": 0.2305,
+    "from_52w_high": -0.064,
+    "stop": 988.21,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.3766,
+    "expected_target": 655.71,
+    "base_target": 530.36,
+    "outside_model_range": false
+   },
+   "news": [
+    "Open-market insider trade reported on SEC Form 4."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 38.6,
+    "anchor_price": 1051.81,
+    "anchor_stop": 988.21,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-12-16",
+     "8-K 2026-12-10"
+    ],
+    "seen_filings": [
+     "0000909832-26-000189",
+     "0000909832-26-000191",
+     "0000909832-26-000193",
+     "0000909832-26-000195",
+     "0000909832-26-000197"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "CSCO": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "AI networking demand is real but concentrated in a few large customers and could be lumpy, while gross margins keep slipping — the stock has already priced in a lot of good news (up 71% in a year).",
+   "papers_brief": {
+    "headline": "Cisco's AI-driven networking boom drove 24% revenue growth and 58% EPS growth, but gross margin keeps slipping on memory costs and hardware…",
+    "bullets": [
+     "Q1 FY27 revenue hit $18.5B, up 24% YoY (vs 11.8% trailing annual growth) - Networking revenue up 43% on AI infrastructure demand from hyperscalers",
+     "Gross margin fell 1.8pts YoY to 63.7% as product mix shifted toward hardware and memory costs rose; this directly echoes the thesis-break risk on margin erosion",
+     "Despite gross margin pressure, operating margin expanded 7.6pts to 30.2% on opex leverage (R&D/SG&A fell to 32.2% of revenue from 40.3%) - net income +59%, diluted EPS +58%",
+     "Filing explicitly flags customer concentration and supply risk tied to hyperscaler AI infrastructure demand as a distinct risk factor to watch",
+     "Valuation is demanding for this profile: 39.2x P/E and 40.8x P/FCF against a business whose 3-yr revenue CAGR is only 3.6%, meaning this quarter's AI-driven spike needs to prove durable, not lumpy"
+    ],
+    "risks": [
+     "Hyperscaler AI infrastructure orders are concentrated and could be lumpy/order-timing driven rather than a sustained growth rate",
+     "Gross margin erosion (down 1.8pts) from memory costs and hardware-heavy mix could persist if AI infrastructure keeps growing faster than software/subscriptions",
+     "Stock trades near 52-week high at a growth-stock multiple (39x P/E) despite only 3.6% 3-yr revenue CAGR, leaving little room for disappointment"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-17",
+     "8-K 2026-12-17",
+     "8-K 2026-11-12"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 60,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "40.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Cisco Systems",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 60.0,
+    "valuation": 50.0,
+    "technical": 88.0,
+    "news_macro": 50.0,
+    "composite": 61.6
+   },
+   "technicals": {
+    "price": 133.23,
+    "regime": "above_200d",
+    "ma50": 107.66,
+    "ma200": 106.65,
+    "pct_vs_200d": 0.2492,
+    "ret_12m": 0.7076,
+    "from_52w_high": -0.0055,
+    "stop": 114.29,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.6507,
+    "expected_target": 46.54,
+    "base_target": 52.4,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 61.6,
+    "anchor_price": 133.23,
+    "anchor_stop": 114.29,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-17",
+     "8-K 2026-12-17",
+     "8-K 2026-11-12"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "DE": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "A single positive growth quarter doesn't erase a three-year sales decline, and at roughly 35 times free cash flow the stock leaves no room for the ag cycle to disappoint again.",
+   "papers_brief": {
+    "headline": "Deere: revenue growth just turned positive (+4.4% y/y) but 3-yr trend still -8%, and stock trades at ~35x FCF — filings offer little else",
+    "bullets": [
+     "Revenue grew 4.4% y/y in the latest annual period, a potential reversal — but 3-yr revenue CAGR is still -8.0%, so the cycle trough isn't clearly behind yet.",
+     "Valuation is rich for a cyclical: P/E 34.74 and P/FCF 34.93 against ROE 17.2% and FCF margin 10.1% — priced for recovery the hard numbers don't yet confirm.",
+     "FY2026 10-K excerpts are thin: the MD&A section is just a cross-reference pointer with no revenue/margin detail disclosed here.",
+     "New legal item: Deere self-disclosed Gator utility-vehicle emissions certification issues (2011-2025 models) to EPA/CARB; CARB proposed penalties 'substantially in excess of $0.3' in Oct 2026, EPA issued a notice of vio…",
+     "Deere lowered its future environmental-proceeding disclosure threshold to $1, meaning smaller enforcement actions will now show up in filings going forward."
+    ],
+    "risks": [
+     "Unresolved EPA/CARB Gator emissions enforcement could bring material civil penalties and reputational drag; outcome still being negotiated.",
+     "Valuation (~35x earnings/FCF) leaves little margin for error if the ag cycle recovery stalls or reverses; 3-yr revenue CAGR remains -8%.",
+     "Ag equipment demand is explicitly tied to farm income, commodity prices, and financing costs per risk factors — no structural demand improvement evidenced in these excerpts."
+    ],
+    "filings_used": [
+     "10-K 2026-12-17",
+     "8-K 2026-12-21"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 47,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "35"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Deere",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 47.0,
+    "valuation": 31.1,
+    "technical": 86.8,
+    "news_macro": 40.0,
+    "composite": 49.5
+   },
+   "technicals": {
+    "price": 641.24,
+    "regime": "above_200d",
+    "ma50": 647.56,
+    "ma200": 617.92,
+    "pct_vs_200d": 0.0377,
+    "ret_12m": 0.3754,
+    "from_52w_high": -0.1109,
+    "stop": 592.91,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.1891,
+    "expected_target": 519.98,
+    "base_target": 509.29,
+    "outside_model_range": false
+   },
+   "news": [
+    "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP).",
+    "Open-market insider trade reported on SEC Form 4."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 49.5,
+    "anchor_price": 641.24,
+    "anchor_stop": 592.91,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-K 2026-12-17",
+     "8-K 2026-12-21"
+    ],
+    "seen_filings": [
+     "0001104659-26-139614",
+     "0001687890-26-000010"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "DIS": {
+   "pm_call": "SOON",
+   "conviction": 50,
+   "pm_summary": "Parks and streaming trends look genuinely healthy and the stock is in a solid uptrend, but a recent controller departure and rising restructuring charges warrant more clarity first.",
+   "papers_brief": {
+    "headline": "Disney revenue up 8% on parks, streaming and NFL/Fubo deals, but EPS fell on tough prior-year tax comps—core trends look healthy",
+    "bullets": [
+     "Revenue grew 8% to $102.3B; services revenue +9% driven by parks/resorts strength, higher subscription and affiliate fees, plus Fubo/NFL deal and a 53rd week (~3pt combined boost)",
+     "Net income fell to $9.9B ($5.63 EPS) from $12.4B ($6.85) vs. prior year, but company attributes this to one-time items: prior-year Hulu tax benefit, a favorable tax settlement, and a Hulu acquisition charge—not operatin…",
+     "Management explicitly notes higher operating income at Experiences and Entertainment segments drove underlying improvement this year",
+     "Restructuring and impairment charges jumped 78% to $1.456B from $819M—watch for what's driving this and whether it recurs",
+     "Interest expense fell 11% despite higher average debt balances, helped by lower average rates; equity income from investees ticked up on a smaller India JV loss"
+    ],
+    "risks": [
+     "Restructuring/impairment charges nearly doubled YoY ($1.46B vs $819M)—no detail given on cause or recurrence",
+     "Principal accounting officer (EVP-Controllership) departed Nov 2026; leadership transition risk in finance function",
+     "Revenue growth was aided by one-time items (53rd week, Fubo/NFL deal) that won't repeat, so headline 8% growth may not be the clean run-rate"
+    ],
+    "filings_used": [
+     "10-K 2026-11-17",
+     "8-K 2026-12-03",
+     "8-K 2026-11-23"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "partial",
+    "unverified_numbers": [
+     "53",
+     "1.456",
+     "1.46"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Walt Disney",
+   "sector": "Communication Services",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 62.0,
+    "valuation": 50.0,
+    "technical": 78.2,
+    "news_macro": 50.0,
+    "composite": 60.4
+   },
+   "technicals": {
+    "price": 136.27,
+    "regime": "above_200d",
+    "ma50": 121.81,
+    "ma200": 106.95,
+    "pct_vs_200d": 0.2741,
+    "ret_12m": 0.2036,
+    "from_52w_high": -0.0027,
+    "stop": 122.19,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 50,
+    "anchor_composite": 60.4,
+    "anchor_price": 136.27,
+    "anchor_stop": 122.19,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-K 2026-11-17",
+     "8-K 2026-12-03",
+     "8-K 2026-11-23"
+    ],
+    "seen_filings": [
+     "0001628280-26-080156",
+     "0001628280-26-080171"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "EW": {
+   "pm_call": "SOON",
+   "conviction": 66,
+   "pm_summary": "Worth owning, but wait for a better price or trend (fundamentals 62, valuation 50, trend 80 of 100). Price is above its 200-day average.",
+   "papers_brief": {
+    "headline": "Q3 beat and guidance raise (TAVR +8%, TMTT +44%) show no sign of the growth/margin breakdown the avoid thesis requires, but valuation remai…",
+    "bullets": [
+     "Q3 sales +10.5% (11.2% cc) to $1.72B; 9-month sales +13.5% to $5.1B, driven by TAVR ($1.24B, +8.0%) and TMTT ($207M, +44.0%)",
+     "FY26 guidance raised across the board: total sales growth to ~11.5% (from 10-11%), TAVR 9.0-9.5%, TMTT $780-790M, adjusted EPS $2.97-3.05 (+18% at midpoint)",
+     "Gross margin ~78% and operating margin 20.8% held steady per metrics - none of the avoid-thesis triggers (growth deceleration, margin compression, FCF stagnation) show up in these filings",
+     "New approvals (SAPIEN M3 RESILIA CE Mark, EVOQUE trans-jugular FDA approval, TRIFORMIS, AUTUS) extend the product pipeline across TAVR/TMTT/surgical",
+     "Valuation is the disconnect: P/E 56.7x, EV/EBIT 46.3x, P/FCF 45.6x against only 10.4% ROE - the stock is pricing far more than the 10-11% organic growth and 22% FCF margin shown here"
+    ],
+    "risks": [
+     "Litigation/insurance-recovery swings remain material and lumpy: $30.7M net litigation expense in 9M26 vs $116.8M in 9M25 - not a clean cost line",
+     "Tariff impact on COGS/demand is explicitly called unpredictable by management with no quantified mitigation plan",
+     "Diluted EPS fell in 9M26 despite sales growth, driven by higher tax expense and impairment charges - earnings quality lagging revenue momentum"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-19",
+     "8-K 2026-11-04"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "56.7",
+     "46.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Edwards Lifesciences",
+   "sector": "Health Care",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 62.0,
+    "valuation": 50.0,
+    "technical": 79.5,
+    "news_macro": 50.0,
+    "composite": 60.7
+   },
+   "technicals": {
+    "price": 106.12,
+    "regime": "above_200d",
+    "ma50": 101.08,
+    "ma200": 89.71,
+    "pct_vs_200d": 0.1829,
+    "ret_12m": 0.2307,
+    "from_52w_high": -0.0259,
+    "stop": 100.59,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.4372,
+    "expected_target": 59.73,
+    "base_target": 45.5,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "held",
+    "proposed_call": "AVOID",
+    "proposed_conviction": 55,
+    "reason": "no material trigger (conviction move < 10 or not backed by a 3-pt composite move, composite move < 10, no new filing, price within 10%, stop and 200d regime intact)",
+    "anchor_call": "SOON",
+    "anchor_conviction": 66,
+    "anchor_composite": 60.7,
+    "anchor_price": 106.12,
+    "anchor_stop": 100.59,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-19",
+     "8-K 2026-11-04"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:41:10Z"
+   }
+  },
+  "GILD": {
+   "pm_call": "BUY",
+   "conviction": 78,
+   "pm_summary": "The core HIV and oncology business is accelerating with expanding margins; the GAAP loss is just one-time deal charges, not a real earnings problem, and the stock is attractively priced.",
+   "papers_brief": {
+    "headline": "Core business accelerating (HIV/Trodelvy strong, margins expanding) but GAAP net loss masks it due to $11.3B IPR&D/M&A charges",
+    "bullets": [
+     "Q3 revenue +7% to $8.3B; 9-month revenue +7% to $23.1B, driven by HIV (+18% Q3) and Trodelvy (+42% Q3), not Veklury/Cell Therapy.",
+     "Product gross margin expanded to 81.0% (Q3) and 79.9% (9mo) from 78.6%/78.1% a year ago — margin trend is improving, not compressing as the bear case fears.",
+     "9-month net loss of $6.0B vs. net income of $6.3B prior year, entirely explained by $11.3B acquired IPR&D expense (Arcellx, Tubulis, Ouro Medicines) and a $1.75B Immunomedics impairment — not operational deterioration.",
+     "Biktarvy +10% Q3 on switching/demand/price; Descovy +49%; but CMS set a Medicare Maximum Fair Price for Biktarvy effective Jan 2028 — a known future pricing headwind.",
+     "Cell Therapy sales -18% Q3 on 'ongoing competitive headwinds'; Veklury -69% Q3 as COVID hospitalizations fade — two legacy growth drivers still shrinking."
+    ],
+    "risks": [
+     "Biktarvy Medicare price-setting (effective 2028) will pressure the single largest product line's realized pricing.",
+     "Cell Therapy franchise continues to lose share to competitors, with no inflection visible in these results.",
+     "Heavy recent M&A/IPR&D spend ($11.3B in 9 months plus $1.75B impairment) raises capital-allocation and integration risk; watch for further write-downs."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-29"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 64,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "11.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Gilead Sciences",
+   "sector": "Health Care",
+   "engine_list": "wait",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 64.0,
+    "valuation": 100.0,
+    "technical": 83.2,
+    "news_macro": 50.0,
+    "composite": 77.2
+   },
+   "technicals": {
+    "price": 163.33,
+    "regime": "above_200d",
+    "ma50": 165.68,
+    "ma200": 144.35,
+    "pct_vs_200d": 0.1315,
+    "ret_12m": 0.3047,
+    "from_52w_high": -0.091,
+    "stop": 149.09,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.5136,
+    "expected_target": 247.21,
+    "base_target": 168.24,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "BUY",
+    "anchor_conviction": 78,
+    "anchor_composite": 77.2,
+    "anchor_price": 163.33,
+    "anchor_stop": 149.09,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-29"
+    ],
+    "seen_filings": [
+     "0001123292-26-001696",
+     "0001310204-26-000039",
+     "0001782135-26-000041"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "GIS": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "The headline earnings jump was all tax and debt accounting - underlying profit actually fell 15% and volumes keep shrinking, with the stock down over a third in the past year.",
+   "papers_brief": {
+    "headline": "GIS Q2 FY27: headline EPS up 101% but it's all tax/debt gains—underlying adjusted profit down 15%, margins still compressing",
+    "bullets": [
+     "Net sales -4% (incl. 2pt Brazil divestiture drag), organic net sales -2% and lagged retail sales growth by 1 point",
+     "Adjusted operating profit -15% in constant currency; adjusted operating margin down 180bps to 15.6%, GAAP operating margin down 270bps to 12.3%",
+     "GAAP diluted EPS +101% to $1.57 driven by a one-time $391M discrete tax benefit and $120M debt-extinguishment gain, not operations; adjusted EPS -4% cc to $1.06",
+     "Six-month organic sales -1%, a 1.5pt improvement vs FY26 trend, but management flags input costs staying elevated for next two quarters (4-5% inflation guided)",
+     "Reaffirmed full-year FY27 guidance but says profit/EPS likely land at low end of ranges due to higher cost outlook; still targeting $750M savings this year, $3B cumulative through FY2030"
+    ],
+    "risks": [
+     "Input cost inflation (4-5% guided) and unfavorable mark-to-market commodity/grain valuations are pressuring gross margin (-340bps GAAP) with no clear near-term relief",
+     "Volume remains the core problem: organic volume -3pts in Q2 despite price/mix +1pt, and GIS still lagging category retail sales growth",
+     "Headline GAAP profit/EPS strength this quarter is non-operational (tax benefit, debt gain); underlying adjusted profit is still shrinking double digits"
+    ],
+    "filings_used": [
+     "10-Q 2026-12-17",
+     "8-K 2026-12-17"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 38,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "General Mills",
+   "sector": "Consumer Staples",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 38.0,
+    "valuation": 50.0,
+    "technical": 15.2,
+    "news_macro": 50.0,
+    "composite": 38.2
+   },
+   "technicals": {
+    "price": 30.93,
+    "regime": "below_200d",
+    "ma50": 33.45,
+    "ma200": 35.23,
+    "pct_vs_200d": -0.1222,
+    "ret_12m": -0.3368,
+    "from_52w_high": -0.3763,
+    "stop": 27.98,
+    "stop_method": "atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 2.5459,
+    "expected_target": 109.67,
+    "base_target": 111.13,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 38.2,
+    "anchor_price": 30.93,
+    "anchor_stop": 27.98,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-12-17",
+     "8-K 2026-12-17"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "GOOGL": {
+   "pm_call": "SOON",
+   "conviction": 50,
+   "pm_summary": "A great business with accelerating ad revenue, but heavy AI spending is eating into cash generation and the stock remains in a downtrend - worth revisiting once the trend turns up.",
+   "papers_brief": {
+    "headline": "Alphabet's Q3 revenue accelerated to +25% y/y with margin expansion, but FCF conversion stayed weak and a $21B swing in other income hit ea…",
+    "bullets": [
+     "Quarterly revenue grew 25% y/y to $127.58B (vs. 15.1% trailing annual growth), with operating income up 30% and operating margin expanding to 32% from 31%.",
+     "Other income/expense swung from +$12.76B to -$8.22B — a ~$21B negative swing — adding volatility below the operating line despite strong core results.",
+     "FCF margin of 18.2% vs. 32% operating margin implies FCF conversion near 0.57x of operating profit, still close to the 0.554x level the thesis flags as insufficient for bull-case FCF growth.",
+     "P/FCF of 48.7x is nearly double the P/E of 27x, underscoring how much heavy AI infrastructure capex is suppressing free cash flow relative to reported earnings.",
+     "New TPU supply agreements began recognizing revenue in Q2 2026, but the filing notes the 'significant majority' won't be recognized until 2027 — AI monetization remains back-loaded while spend is front-loaded."
+    ],
+    "risks": [
+     "FCF conversion is stuck near the 0.554x threshold the thesis identifies as too low to support bull-case FCF growth assumptions.",
+     "Rising, concentrated AI infrastructure investment (TPUs, data centers) could keep capex elevated and FCF margin depressed longer than expected.",
+     "Other income/expense line is volatile (-$21B swing this quarter) from securities and equity-method investments, clouding net income trends."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-29",
+     "8-K 2026-11-24",
+     "8-K 2026-11-05"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 63,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "partial",
+    "unverified_numbers": [
+     "127.58",
+     "12.76",
+     "8.22",
+     "0.57",
+     "48.7"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Alphabet",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 63.0,
+    "valuation": 50.0,
+    "technical": 28.6,
+    "news_macro": 50.0,
+    "composite": 50.9
+   },
+   "technicals": {
+    "price": 292.91,
+    "regime": "below_200d",
+    "ma50": 292.62,
+    "ma200": 333.9,
+    "pct_vs_200d": -0.1228,
+    "ret_12m": -0.0682,
+    "from_52w_high": -0.2832,
+    "stop": 272.41,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.534,
+    "expected_target": 136.5,
+    "base_target": 134.43,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 50,
+    "anchor_composite": 50.9,
+    "anchor_price": 292.91,
+    "anchor_stop": 272.41,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-29",
+     "8-K 2026-11-24",
+     "8-K 2026-11-05"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "HD": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Margins are shrinking even with a one-time tariff refund boost, and sales growth is coming entirely from higher prices while actual customer traffic is falling.",
+   "papers_brief": {
+    "headline": "HD margins compressed again this quarter even with one-time tariff refunds boosting COGS; growth is acquisition-driven, not organic — core…",
+    "bullets": [
+     "Q3 gross margin fell to 32.8% from 33.4% YoY (9-mo: 33.2% vs 33.5%), despite a $55M tariff-refund benefit booked in COGS this quarter — underlying margin trend is worse than the headline.",
+     "Net sales +4.9% in Q3, but comparable sales only +2.2%, entirely driven by +3.0% ticket (price/mix) while comparable transactions fell -0.5% — volume growth is negative.",
+     "Growth is being bought: net sales lift relied on GMS (acquired Sep 2025) and Mingledorff's (acquired May 2026) acquisitions plus new stores, not core demand acceleration.",
+     "ROIC fell to 24.5% TTM from 26.3% a year ago, explicitly due to the ongoing pause in share buybacks inflating average equity — capital return has stalled.",
+     "9-mo cash use: $7.0B dividends, $4.9B debt repayment, $2.7B capex, $1.8B acquisitions — no buybacks; capital allocation is defensive, not growth-reinforcing."
+    ],
+    "risks": [
+     "Gross margin is contracting YoY even with a one-time ~$740M tariff refund tailwind; absent that, margin compression is worse.",
+     "Comparable sales growth is pure price/ticket (+3.0%) with negative traffic (-0.5%), signaling soft organic unit demand amid housing affordability pressure.",
+     "Buyback pause persists with no stated resumption plan, structurally depressing ROIC and EPS support as equity base grows."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-20",
+     "8-K 2026-11-17",
+     "8-K 2026-11-17"
+    ],
+    "thesis_status": "broken",
+    "stance": "negative",
+    "fundamental_score": 34,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Home Depot",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 34.0,
+    "valuation": 16.5,
+    "technical": 66.2,
+    "news_macro": 50.0,
+    "composite": 36.8
+   },
+   "technicals": {
+    "price": 332.4,
+    "regime": "above_200d",
+    "ma50": 338.42,
+    "ma200": 328.13,
+    "pct_vs_200d": 0.013,
+    "ret_12m": -0.0364,
+    "from_52w_high": -0.164,
+    "stop": 318.33,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.3352,
+    "expected_target": 220.97,
+    "base_target": 228.64,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 36.8,
+    "anchor_price": 332.4,
+    "anchor_stop": 318.33,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-20",
+     "8-K 2026-11-17",
+     "8-K 2026-11-17"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "HLT": {
+   "pm_call": "AVOID",
+   "conviction": 50,
+   "pm_summary": "Room pricing growth has basically stalled while the stock still trades at a steep premium to that slowing growth rate — the valuation doesn't match the business momentum anymore.",
+   "papers_brief": {
+    "headline": "Hilton keeps growing rooms and loyalty members, but RevPAR growth has stalled and the stock trades at a steep premium to that slowing growth",
+    "bullets": [
+     "Net unit growth +6.0% YoY to 1,408,417 rooms across 9,620 hotels; Hilton Honors members +15% YoY to 270 million — fee-based pipeline still expanding.",
+     "RevPAR trends are mixed and essentially flat: one period -0.5% to $71.78, another +1.7% to $68.31 — pricing/demand momentum has cooled from prior post-pandemic growth.",
+     "Revenue growth is decelerating: 7.7% y/y vs. 11.1% 3-yr CAGR, even as operating margin stays healthy at 22.4% and FCF margin at 16.8%.",
+     "Valuation is rich relative to that deceleration: P/E 53.5x, P/FCF 38.4x, EV/EBIT 33.2x — priced for growth the filings don't clearly show accelerating.",
+     "Oct 20, 2026 8-K: Hilton notified NYSE of intent to voluntarily delist and move its listing to Nasdaq — an unusual corporate action with no rationale given in the excerpt."
+    ],
+    "risks": [
+     "RevPAR growth near flat (-0.5% to +1.7%) suggests room pricing/occupancy momentum is plateauing after the post-pandemic recovery.",
+     "Company cites elevated inflation and interest rates as causing delays in pipeline hotel openings and new development.",
+     "Stock priced at ~53x earnings and ~38x FCF leaves little margin for error if top-line growth keeps decelerating from the 11% 3-yr CAGR."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-27",
+     "8-K 2026-10-27",
+     "8-K 2026-10-20"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "53.5",
+     "33.2"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Hilton Worldwide",
+   "sector": "Consumer Discretionary",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 50.0,
+    "technical": 79.3,
+    "news_macro": 50.0,
+    "composite": 59.1
+   },
+   "technicals": {
+    "price": 357.28,
+    "regime": "above_200d",
+    "ma50": 362.47,
+    "ma200": 332.06,
+    "pct_vs_200d": 0.0759,
+    "ret_12m": 0.2262,
+    "from_52w_high": -0.0631,
+    "stop": 331.84,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 50,
+    "anchor_composite": 59.1,
+    "anchor_price": 357.28,
+    "anchor_stop": 331.84,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-27",
+     "8-K 2026-10-27",
+     "8-K 2026-10-20"
+    ],
+    "seen_filings": [
+     "0001827369-26-000010"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "HON": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "After spinning off Aerospace, this is a structurally different, more cyclical company than the one with the track record, and leftover liability exposure from the breakup adds uncertainty.",
+   "papers_brief": {
+    "headline": "HON is no longer the company it was: Aerospace spun off, Quantinuum deconsolidated, portfolio in flux",
+    "bullets": [
+     "Aerospace Spin-Off completed June 29, 2026 — the historically largest, highest-margin segment is gone from continuing results; remaining HON now just Building Automation, Process Automation & Technology, and Industrial…",
+     "Quantinuum IPO closed June 4, 2026; HON kept only a 48% stake and now accounts for it as an equity method investment, not consolidated.",
+     "Active portfolio churn: bought Johnson Matthey Catalyst Technologies for $1,743M (July 17, 2026); divested WWS and PSS businesses (July/Aug 2026), booking a $311M impairment YTD on assets held for sale.",
+     "Top line growth is thin and price-driven — net sales +1% Q3, +2% YTD, mostly from pricing actions, not volume; Q3 gross margin rose 440bps to 40.4% but partly reflects divestiture mix shift, not organic improvement.",
+     "$241M loss on debt extinguishment YTD from tender offers/redemptions shows balance-sheet reshuffling around the separation; filings don't give clean net-debt-to-equity or FCF conversion trend data to confirm or deny the…"
+    ],
+    "risks": [
+     "The business you'd be buying today is structurally different from legacy HON — no more Aerospace earnings power; remaining mix is more industrial/cyclical.",
+     "HON retains contractual indemnification exposure on liabilities tied to WWS, PSS, and other divested/spun-off businesses per risk factors.",
+     "Simultaneous spin-off, IPO, acquisition, and two divestitures in one year create real integration and execution risk management flags directly."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-22",
+     "8-K 2026-11-30",
+     "8-K 2026-10-22"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 45,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Honeywell International",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 45.0,
+    "valuation": 52.6,
+    "technical": 63.2,
+    "news_macro": 50.0,
+    "composite": 51.4
+   },
+   "technicals": {
+    "price": 234.48,
+    "regime": "above_200d",
+    "ma50": 223.65,
+    "ma200": 226.94,
+    "pct_vs_200d": 0.0332,
+    "ret_12m": 0.1436,
+    "from_52w_high": -0.0991,
+    "stop": 218.99,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.0262,
+    "expected_target": 240.63,
+    "base_target": 231.19,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 51.4,
+    "anchor_price": 234.48,
+    "anchor_stop": 218.99,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-22",
+     "8-K 2026-11-30",
+     "8-K 2026-10-22"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "ITW": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Operationally excellent with record margins, but at roughly 25 times earnings against a near-flat multi-year sales trend, the price already reflects all the good news.",
+   "papers_brief": {
+    "headline": "Q3 beat and raised guidance: record 27.8% operating margin, organic growth accelerating to ~5% ex-tornado",
+    "bullets": [
+     "Q3 revenue $4.24B (+4.4%), organic growth +3.8% (~5% excluding $40M Welding tornado hit); North America organic +6%",
+     "Operating income hit a quarterly record $1.18B (+5.9%), margin expanded 40bps to 27.8% as price/cost stayed favorable despite rising raw material costs",
+     "GAAP EPS $3.00 (+6.8%); FY26 EPS guidance raised to $11.45-$11.55 (+10% midpoint), revenue growth guide raised to 4.5-5.5%, margin guide 26.5-27.5%",
+     "100% FCF conversion of net income ($851M FCF in Q3); $187M buybacks in quarter, ~$1.5B guided for FY; dividend raised 7% to $6.88/share, 63rd straight annual increase",
+     "Engine's bear case (margin compression / leverage spike) is not visible in this quarter's results - margins expanded, not contracted"
+    ],
+    "risks": [
+     "ROE of 95% signals a thin/leveraged equity base (per metrics); sharp leverage increase would raise balance-sheet risk given this low equity cushion",
+     "Valuation is full (P/E 25.5x, EV/EBIT 20.5x) against a weak 3-year revenue CAGR of just 0.2%, leaving little room for multiple compression if growth stalls",
+     "Favorable price/cost this quarter could reverse if raw material inflation outpaces pricing power across the 88 divisions"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-28",
+     "8-K 2026-10-27"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 72,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "25.5",
+     "20.5"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Illinois Tool Works",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 72.0,
+    "valuation": 0.3,
+    "technical": 73.8,
+    "news_macro": 50.0,
+    "composite": 48.6
+   },
+   "technicals": {
+    "price": 281.11,
+    "regime": "above_200d",
+    "ma50": 280.17,
+    "ma200": 270.95,
+    "pct_vs_200d": 0.0375,
+    "ret_12m": 0.1163,
+    "from_52w_high": -0.0727,
+    "stop": 265.11,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.4974,
+    "expected_target": 141.3,
+    "base_target": 154.63,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 48.6,
+    "anchor_price": 281.11,
+    "anchor_stop": 265.11,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-28",
+     "8-K 2026-10-27"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "JNJ": {
+   "pm_call": "CLOSE",
+   "conviction": 65,
+   "pm_summary": "Immunology revenue keeps eroding from biosimilar competition with no end in sight, and at current prices there's barely any upside left to compensate for that risk.",
+   "papers_brief": {
+    "headline": "JNJ growth holding at ~6% as oncology surges, but STELARA/biosimilar erosion in immunology persists and valuation is full",
+    "bullets": [
+     "9-month 2026 sales $74.8B, +7.4% reported (+6.0% operational) vs $69.6B prior year; Q3 sales $25.4B, +5.9% reported (+6.0% operational)",
+     "Innovative Medicine 9-month sales $48.6B, +8.8%, led by Oncology +16.7% op growth (DARZALEX, CARVYKTI, TECVAYLI, RYBREVANT/LAZCLUZE)",
+     "Immunology op growth just +1.4% as TREMFYA gains are offset by STELARA biosimilar erosion (~7.8% drag on segment); SIMPONI biosimilars now live in Europe, possible US entrant later 2026 adding a new headwind",
+     "Orthopaedics separation (announced Oct 2025) targeted for completion mid-2027 — will reshape MedTech segment and management focus",
+     "Two Dec 2026 8-Ks (Item 5, Item 7) are cover-page filings only — no substantive disclosure in the excerpts provided"
+    ],
+    "risks": [
+     "STELARA biosimilar competition cut ~4.7% from 9-month worldwide operational sales and management expects continued pressure",
+     "SIMPONI biosimilar entry (Europe live, possible US 2026) and REMICADE erosion threaten further immunology revenue loss",
+     "Valuation is rich for the growth rate: P/FCF 31x and P/E 22.8x against ~6% revenue growth, stock already -12.5% from 52w high"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-21",
+     "8-K 2026-12-14",
+     "8-K 2026-12-08"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Johnson & Johnson",
+   "sector": "Health Care",
+   "engine_list": "sell",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 56.9,
+    "technical": 80.6,
+    "news_macro": 50.0,
+    "composite": 61.4
+   },
+   "technicals": {
+    "price": 257.76,
+    "regime": "above_200d",
+    "ma50": 267.22,
+    "ma200": 253.06,
+    "pct_vs_200d": 0.0186,
+    "ret_12m": 0.2526,
+    "from_52w_high": -0.1119,
+    "stop": 247.3,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.069,
+    "expected_target": 275.54,
+    "base_target": 299.38,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "CLOSE",
+    "anchor_conviction": 65,
+    "anchor_composite": 61.4,
+    "anchor_price": 257.76,
+    "anchor_stop": 247.3,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-21",
+     "8-K 2026-12-14",
+     "8-K 2026-12-08"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "JPM": {
+   "pm_call": "SOON",
+   "conviction": 51,
+   "pm_summary": "Worth owning, but wait for a better price or trend (fundamentals 62, valuation 50, trend 30 of 100). Price is below its 200-day average.",
+   "papers_brief": {
+    "headline": "JPM: solid returns and reasonable valuation, but filings excerpts provided contain no disclosed detail to confirm what's driving results",
+    "bullets": [
+     "ROE of 15.7% and P/E of 14.25x point to a well-run, reasonably priced franchise for a long-term holder",
+     "Revenue grew 2.8% y/y but 3yr CAGR of 12.3% suggests growth has decelerated sharply from recent years",
+     "Stock is 16.6% off its 52-week high, which may reflect rate-cycle or credit-cycle concerns not detailed in these excerpts",
+     "Filing excerpts (10-Q table of contents, two 8-K cover pages) contain no actual MD&A text, credit-quality data, or capital-return figures — cannot verify drivers of the growth slowdown or confirm segment performance fro…",
+     "No buyback, dividend, or credit-loss commentary is present in the excerpts to assess capital allocation this period"
+    ],
+    "risks": [
+     "Growth deceleration (12.3% 3yr CAGR vs 2.8% latest) could signal slowing loan/fee momentum or margin pressure not explained in excerpts",
+     "Filings provided are essentially content-free (TOC and 8-K cover pages only) — no actual risk factor or legal proceeding detail to assess",
+     "Share price decline of 16.6% from 52-week high may reflect market concerns (credit, rates) that the excerpts do not substantiate or refute"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-03",
+     "8-K 2026-12-15",
+     "8-K 2026-12-07"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "JPMorgan Chase",
+   "sector": "Financials",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 62.0,
+    "valuation": 50.0,
+    "technical": 29.8,
+    "news_macro": 50.0,
+    "composite": 50.8
+   },
+   "technicals": {
+    "price": 311.5,
+    "regime": "below_200d",
+    "ma50": 324.47,
+    "ma200": 326.09,
+    "pct_vs_200d": -0.0448,
+    "ret_12m": -0.0443,
+    "from_52w_high": -0.1501,
+    "stop": 293.35,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "held",
+    "proposed_call": "AVOID",
+    "proposed_conviction": 40,
+    "reason": "no material trigger (conviction move < 10 or not backed by a 3-pt composite move, composite move < 10, no new filing, price within 10%, stop and 200d regime intact)",
+    "anchor_call": "SOON",
+    "anchor_conviction": 51,
+    "anchor_composite": 50.8,
+    "anchor_price": 311.5,
+    "anchor_stop": 293.35,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-03",
+     "8-K 2026-12-15",
+     "8-K 2026-12-07"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:41:10Z"
+   }
+  },
+  "KO": {
+   "pm_call": "AVOID",
+   "conviction": 65,
+   "pm_summary": "A nearly $1 billion write-down on a recent acquisition plus cash generation that's far weaker than reported earnings undercuts the premium price the stock still commands.",
+   "papers_brief": {
+    "headline": "KO: premium valuation meets a $960M BodyArmor write-down and no evidence of the FCF acceleration the bull case needs",
+    "bullets": [
+     "Q4 2025 BodyArmor trademark impairment of $960M (carrying value now $2,440M) driven by slowing category growth, intensifying competition, and cut long-term projections.",
+     "Filing flags risk of further impairment if BodyArmor results miss revised plan or discount rates rise without offsetting operating gains.",
+     "Valuation remains stretched: P/E 30.6x, EV/EBIT 31.5x, and P/FCF 75.8x versus an 11.0% FCF margin that is not expanding.",
+     "Revenue growth is modest (1.9% y/y, 3.7% 3yr CAGR) with high margins (gross 61.6%, operating 28.7%) but no sign of the ~26% first-year FCF growth the bull case requires.",
+     "CFO transition announced (Elkins to succeed Murphy April 2027) and Howard Buffett rejoins board - governance continuity, not a fundamental catalyst."
+    ],
+    "risks": [
+     "Further BodyArmor impairment possible if near-term results miss revised forecasts or discount rates rise.",
+     "FCF conversion stuck at a low 11% margin while P/FCF near 76x leaves little room for multiple compression if cash generation doesn't improve.",
+     "Ongoing IRS transfer-pricing litigation (Tax Court since 2015, adjustment increased by $385M) remains an unresolved tail risk."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-14",
+     "8-K 2026-11-23"
+    ],
+    "thesis_status": "broken",
+    "stance": "negative",
+    "fundamental_score": 42,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "31.5",
+     "75.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Coca-Cola",
+   "sector": "Consumer Staples",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 35.0,
+    "valuation": 50.0,
+    "technical": 85.3,
+    "news_macro": 50.0,
+    "composite": 51.1
+   },
+   "technicals": {
+    "price": 94.07,
+    "regime": "above_200d",
+    "ma50": 95.05,
+    "ma200": 85.71,
+    "pct_vs_200d": 0.0975,
+    "ret_12m": 0.3464,
+    "from_52w_high": -0.0645,
+    "stop": 90.96,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.697,
+    "expected_target": 28.5,
+    "base_target": 30.52,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 65,
+    "anchor_composite": 51.1,
+    "anchor_price": 94.07,
+    "anchor_stop": 90.96,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-14",
+     "8-K 2026-11-23"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "LIN": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "Margins are compressing even on an adjusted basis while the stock trades near 33 times earnings for just 3% growth - an expensive price for a business losing momentum.",
+   "papers_brief": {
+    "headline": "Linde's margins are compressing even on an adjusted basis while trading at 33x earnings and 45x FCF for 3% growth — valuation and fundament…",
+    "bullets": [
+     "Q3 adjusted operating margin fell to 29.4% from 29.7% YoY; YTD adjusted margin 29.6% vs 29.9% — pricing/productivity gains no longer outpacing cost inflation.",
+     "Reported Q3 operating margin dropped to 22.9% from 27.5% on a new 2026 cost-reduction program: $200M severance plus $183M non-cash charges tied to U.S. homecare business.",
+     "Cost of sales rose to 52.8% of sales in Q3 vs 50.8% a year ago — input/labor cost inflation is eating into the pricing gains management touts.",
+     "Nov 2026: issued €1.3B of new notes (3.70% 2029s, 4.00% 2033s) and amended the revolving credit facility — incremental leverage, not debt paydown, during a cost-cutting cycle.",
+     "Reported diluted EPS fell 11% to $3.66 even as adjusted EPS rose 9% to $4.59 — the gap between GAAP and adjusted results is widening, a flag for earnings quality."
+    ],
+    "risks": [
+     "Revenue growth is just 3% YoY and only 0.6% on a 3-year CAGR basis — pricing, not volume, is carrying sales, which is not sustainable indefinitely.",
+     "Severance/restructuring charges recurring ($200M in Q3 alone) suggest underlying cost structure problems rather than one-off items.",
+     "Stock is only 8.3% off its 52-week high despite margin compression, leaving little cushion if the market reprices the multiple down to match slowing fundamentals."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-29",
+     "8-K 2026-12-01",
+     "8-K 2026-11-12"
+    ],
+    "thesis_status": "broken",
+    "stance": "negative",
+    "fundamental_score": 38,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "1.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Linde",
+   "sector": "Materials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 35.0,
+    "valuation": 30.2,
+    "technical": 77.8,
+    "news_macro": 40.0,
+    "composite": 42.6
+   },
+   "technicals": {
+    "price": 508.25,
+    "regime": "above_200d",
+    "ma50": 512.17,
+    "ma200": 500.88,
+    "pct_vs_200d": 0.0147,
+    "ret_12m": 0.1956,
+    "from_52w_high": -0.0729,
+    "stop": 486.3,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.1976,
+    "expected_target": 407.83,
+    "base_target": 412.62,
+    "outside_model_range": false
+   },
+   "news": [
+    "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP)."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 42.6,
+    "anchor_price": 508.25,
+    "anchor_stop": 486.3,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-29",
+     "8-K 2026-12-01",
+     "8-K 2026-11-12"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "LMT": {
+   "pm_call": "BUY",
+   "conviction": 85,
+   "pm_summary": "Back-to-back guidance raises and a record $292B backlog show real demand strength, and the stock still trades well below estimated fair value despite being in a strong uptrend.",
+   "papers_brief": {
+    "headline": "LMT delivered its second straight guidance raise: sales +11%, EPS +15%, and backlog hit a record $292B on new missile awards",
+    "bullets": [
+     "Q3 sales $20.7B (+11% y/y) with growth in all four segments; 9-month sales $58.8B vs $54.7B prior year (+7.4%)",
+     "Diluted EPS $7.97 vs $6.95 y/y (+14.7%); net earnings $1.8B vs $1.6B, driven by segment operating profit up $200M on munitions ramps and Aeronautics volume",
+     "Backlog jumped 27% sequentially to a record $292.0B, including a new $52.5B multi-year PAC-3 MSE award plus THAAD, PrSM, JATM and F-35 framework agreements",
+     "Capital returns intact: 24th consecutive annual dividend increase; 9-month FCF $5.6B vs $4.2B prior year (+35%), though Q3 FCF alone dipped to $3.0B from $3.3B on receipt timing",
+     "FY2027 defense budget outcome still unresolved — operating under a continuing resolution through Dec 11, 2026 at FY2026 funding levels despite a proposed $1.5T topline request"
+    ],
+    "risks": [
+     "FY2027 appropriations unresolved; continuing resolution only extends to Dec 11, 2026, creating near-term funding/timing uncertainty",
+     "Fixed-price contract margin exposure to inflation and rare-earth mineral supply disruptions if mitigation efforts fall short",
+     "Quarterly FCF declined y/y on customer receipt timing, a reminder that cash conversion can be lumpy despite strong backlog growth"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-22",
+     "8-K 2026-10-22"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 80,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "partial",
+    "unverified_numbers": [
+     "58.8",
+     "54.7",
+     "14.7",
+     "4.2"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Lockheed Martin",
+   "sector": "Industrials",
+   "engine_list": "buy",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 80.0,
+    "valuation": 91.8,
+    "technical": 82.7,
+    "news_macro": 50.0,
+    "composite": 81.1
+   },
+   "technicals": {
+    "price": 624.79,
+    "regime": "above_200d",
+    "ma50": 599.13,
+    "ma200": 562.61,
+    "pct_vs_200d": 0.1105,
+    "ret_12m": 0.2948,
+    "from_52w_high": -0.0971,
+    "stop": 588.18,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.4176,
+    "expected_target": 885.73,
+    "base_target": 816.52,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "BUY",
+    "anchor_conviction": 85,
+    "anchor_composite": 81.1,
+    "anchor_price": 624.79,
+    "anchor_stop": 588.18,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-22",
+     "8-K 2026-10-22"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "LOW": {
+   "pm_call": "AVOID",
+   "conviction": 65,
+   "pm_summary": "Margins have compressed for two straight quarters and leverage is rising while returns on capital fall — the growth you see is mostly from an acquisition masking soft underlying traffic.",
+   "papers_brief": {
+    "headline": "Gross margin compressed for a second straight quarter and leverage/ROIC worsened, even as acquisition-driven sales growth masks soft traffic",
+    "bullets": [
+     "Q3 net sales +9.3% to $22.8B (acquisition-boosted), but comp sales of +1.8% came entirely from +3.5% avg ticket while transactions fell -1.7% - traffic is weak.",
+     "Gross margin fell 124bps in Q3 (32.95% vs 34.19%) and 90bps over 9mo, due to FBM/ADG acquisition cost structure, higher freight/fuel, and mix - direct evidence against the margin-expansion thesis.",
+     "ROIC dropped to 22.9% from 26.1% as average debt+shareholders' deficit rose to $35.0B from $30.3B; net earnings/avg debt fell to 19.2% from 22.4% - leverage trending the wrong way.",
+     "Capital returns intact for now: $2.0B dividends paid and $2.4B debt repaid in 9mo; company reaffirmed FY2026 outlook at Dec 9 investor day.",
+     "Stock is -26.1% from 52-week high despite top-line growth, consistent with market pricing in margin/leverage deterioration."
+    ],
+    "risks": [
+     "Gross margin compression is now a two-quarter trend (-124bps Q3, -90bps 9mo), partly tied to acquisition integration costs that may not be transitory.",
+     "Leverage is rising (avg debt+deficit $35.0B vs $30.3B) and ROIC falling (22.9% vs 26.1%) - a continuation would pressure buyback/dividend capacity.",
+     "Reported growth is M&A- and price-driven; underlying demand is soft with comp transactions down -1.7% in Q3 and larger discretionary projects still pressured."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-25",
+     "8-K 2026-12-15",
+     "8-K 2026-12-09"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 42,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "35.0",
+     "30.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Lowe's",
+   "sector": "Consumer Discretionary",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 42.0,
+    "valuation": 95.5,
+    "technical": 63.3,
+    "news_macro": 50.0,
+    "composite": 63.1
+   },
+   "technicals": {
+    "price": 219.4,
+    "regime": "above_200d",
+    "ma50": 220.07,
+    "ma200": 217.5,
+    "pct_vs_200d": 0.0088,
+    "ret_12m": -0.094,
+    "from_52w_high": -0.2513,
+    "stop": 208.5,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.4548,
+    "expected_target": 319.18,
+    "base_target": 257.48,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 65,
+    "anchor_composite": 63.1,
+    "anchor_price": 219.4,
+    "anchor_stop": 208.5,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-25",
+     "8-K 2026-12-15",
+     "8-K 2026-12-09"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MCD": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Same-store sales growth has slowed to just 1.5% and the company is committing $8.5 billion to prop up its franchisees, both signs the easy growth story is fading at a still-rich 23x earnings.",
+   "papers_brief": {
+    "headline": "Comp sales slow to 1.5% in Q3 as McDonald's commits $8.5B to prop up franchisee economics—bear case gaining traction at a 23x P/E",
+    "bullets": [
+     "Global comparable sales rose just 1.5% in Q3 and 2.1% for nine months 2026—anemic growth that supports the bear thesis, not the FCF-expansion bull case.",
+     "Revenue growth of 3.7% y/y trails the 3-year CAGR of 5.1%, showing deceleration rather than the acceleration needed to justify current multiples.",
+     "Company pledged ~$8.5B in cash partnering support (rent relief/capital) through 2036, including $5B by 2030—an admission that franchisee unit economics need subsidizing, a drag on future FCF.",
+     "Issued $1.2B of new medium-term notes at elevated 5.2%/5.6% coupons (2031/2036), adding higher-cost debt that will weigh on interest expense and FCF.",
+     "Stock trades 17% below its 52-week high at $283.81 but still commands rich multiples (P/E 23.4x, P/FCF 27.9x, EV/EBIT 19.3x) despite the growth slowdown."
+    ],
+    "risks": [
+     "Comp sales in the 1.5-2.1% range risk FY2026 landing at the low/anemic end flagged by the bear thesis, undermining valuation support.",
+     "$8.5B franchisee cash support through 2036 is a direct cash outflow that could cap FCF growth even as margins stay high (46.1% operating margin).",
+     "New debt priced at 5.2-5.6% adds interest cost into FY2027+ just as top-line growth is decelerating."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-06",
+     "8-K 2026-11-17",
+     "8-K 2026-11-04"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 45,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "partial",
+    "unverified_numbers": [
+     "1.2",
+     "23.4",
+     "27.9",
+     "027"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "McDonald's",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 45.0,
+    "valuation": 25.9,
+    "technical": 52.2,
+    "news_macro": 50.0,
+    "composite": 41.2
+   },
+   "technicals": {
+    "price": 287.03,
+    "regime": "above_200d",
+    "ma50": 271.78,
+    "ma200": 274.77,
+    "pct_vs_200d": 0.0446,
+    "ret_12m": -0.0766,
+    "from_52w_high": -0.1601,
+    "stop": 272.38,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.2411,
+    "expected_target": 217.84,
+    "base_target": 178.86,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 41.2,
+    "anchor_price": 287.03,
+    "anchor_stop": 272.38,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-06",
+     "8-K 2026-11-17",
+     "8-K 2026-11-04"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MDLZ": {
+   "pm_call": "SOON",
+   "conviction": 50,
+   "pm_summary": "Growth is fine for now, but price hikes are starting to hurt demand in Europe and cocoa costs remain structurally high — want to see that pressure ease before buying.",
+   "papers_brief": {
+    "headline": "MDLZ still growing (+5.8% yoy) but price hikes are denting European demand while cocoa costs stay structurally elevated",
+    "bullets": [
+     "Revenue growth +5.8% yoy, 7.0% 3yr CAGR — still expanding, but company explicitly flags that price increases have hurt consumer demand elasticity, particularly in Europe",
+     "Cocoa prices below prior-year peak but expected to stay elevated vs historical levels near/medium-term, pressuring an already thin 28.4% gross margin and 9.2% operating margin",
+     "Tariff overhang: paid ~$20M under IEEPA tariffs later ruled unlawful, $14M refunded so far with timing of rest uncertain; new tariffs under other U.S. trade authority could follow and are flagged as potentially 'signifi…",
+     "Russia (3.1%) and Ukraine (0.3%) of Q3 revenue remain consolidated with ongoing war-related operational risk; no new capex/advertising in Russia",
+     "Valuation looks full for the growth on offer: P/E 32.3x, P/FCF 24.5x against 9.5% ROE and 8.4% FCF margin; no capital allocation detail (buybacks/dividend) in these excerpts"
+    ],
+    "risks": [
+     "Price-driven demand elasticity in Europe could spread to other regions, turning pricing gains into volume losses",
+     "Elevated cocoa costs persist even post-peak, squeezing margins that are already modest for a branded snacking leader",
+     "Trade policy remains unsettled; company explicitly warns further tariff actions would be a significant adverse impact"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-29",
+     "8-K 2026-11-25",
+     "8-K 2026-10-29"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 53,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Mondelez International",
+   "sector": "Consumer Staples",
+   "engine_list": "wait",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 53.0,
+    "valuation": 81.5,
+    "technical": 77.0,
+    "news_macro": 50.0,
+    "composite": 66.0
+   },
+   "technicals": {
+    "price": 63.89,
+    "regime": "above_200d",
+    "ma50": 65.16,
+    "ma200": 61.64,
+    "pct_vs_200d": 0.0365,
+    "ret_12m": 0.1799,
+    "from_52w_high": -0.073,
+    "stop": 61.09,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.315,
+    "expected_target": 84.01,
+    "base_target": 77.27,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 50,
+    "anchor_composite": 66.0,
+    "anchor_price": 63.89,
+    "anchor_stop": 61.09,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-29",
+     "8-K 2026-11-25",
+     "8-K 2026-10-29"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "META": {
+   "pm_call": "SOON",
+   "conviction": 45,
+   "pm_summary": "Core ad business is still growing well, but a nearly $10B legal settlement and ongoing EU regulatory pressure are becoming large, unpredictable costs worth watching settle out.",
+   "papers_brief": {
+    "headline": "Q3 revenue +26% to $64.6B, but $9.89B AG settlement charge crushed operating income (-37%) and FoA margin (49%→27%)",
+    "bullets": [
+     "Total revenue $64.60B, +26% y/y, driven by ads; ad impressions +10% y/y and price per ad +14% y/y show core monetization still accelerating.",
+     "Operating income fell 37% to $12.99B as a $9.89B charge for the August 2026 multistate AG settlement hit results alongside rising data center/cloud and third-party AI token costs.",
+     "Family of Apps operating margin compressed sharply to 27% from 49% a year ago, almost entirely a function of the legal charge, not underlying ad economics.",
+     "Headcount down 15% y/y to 66,775 — continued efficiency push even as revenue grows, a positive signal for underlying cost discipline ex-charge.",
+     "Reality Labs still losing money (op margin -932%), with EU also holding a ~€798M Facebook Marketplace antitrust fine under appeal — filings give no new capital allocation or buyback/dividend detail this quarter."
+    ],
+    "risks": [
+     "One-time items are getting large and frequent: $9.89B AG settlement charge plus a separate ~€798M EU antitrust fine (on appeal) signal a rising, less predictable legal cost base.",
+     "Regulatory pressure (GDPR, DMA, state privacy/age laws) continues to constrain ad targeting/measurement, which management says will keep weighing on ad revenue and engagement.",
+     "Reality Labs remains a persistent, deeply negative-margin segment (-932% op margin this quarter) with no stated path to breakeven in these excerpts."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-22",
+     "8-K 2026-12-08",
+     "8-K 2026-11-23"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 64,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Meta Platforms",
+   "sector": "Information Technology",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 64.0,
+    "valuation": 50.0,
+    "technical": 73.4,
+    "news_macro": 50.0,
+    "composite": 60.3
+   },
+   "technicals": {
+    "price": 736.89,
+    "regime": "above_200d",
+    "ma50": 648.9,
+    "ma200": 629.67,
+    "pct_vs_200d": 0.1703,
+    "ret_12m": 0.1082,
+    "from_52w_high": -0.0551,
+    "stop": 616.54,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [
+    "Open-market insider trade reported on SEC Form 4."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 45,
+    "anchor_composite": 60.3,
+    "anchor_price": 736.89,
+    "anchor_stop": 616.54,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-22",
+     "8-K 2026-12-08",
+     "8-K 2026-11-23"
+    ],
+    "seen_filings": [
+     "0000950103-26-019375",
+     "0000950103-26-019780"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MRK": {
+   "pm_call": "AVOID",
+   "conviction": 70,
+   "pm_summary": "Cheap on paper, but Keytruda — the single biggest product — faces price controls starting 2027-2029 and the vaccine business is shrinking, a classic value trap setup.",
+   "papers_brief": {
+    "headline": "Growth cools to 1.3% as IRA price-setting and German reform begin squeezing Keytruda, Merck's flagship drug, starting 2027-2029",
+    "bullets": [
+     "Q3 sales $18.1B (+5%) and 9-mo sales $51.0B (+5%) look fine, but annual revenue growth is only 1.3% y/y vs 3.1% 3yr CAGR, and ~$550M of the Q3 beat was purchase-timing, not demand",
+     "IRA government price-setting is creeping up the product list: Januvia effective Jan 2026, Janumet/Janumet XR Jan 2027, Lenvima 2028, and Keytruda expected to be selected in 2027 for a 2029 effective price",
+     "Germany's new GKV-BStabG law (effective Jan 2027) specifically calls out downward pressure on Keytruda revenue - first concrete market confirming the pricing erosion thesis",
+     "Oncology (Keytruda/Keytruda Qlex, Welireg +56-58%) and cardiometabolic (Winrevair, newly acquired Ohtuvayre) are offsetting a declining vaccines franchise (Gardasil, Vaxneuvance, Bridion, Lagevrio all down)",
+     "P/E of 18.4x vs P/FCF of 27.2x shows free cash flow lagging net income even with ROE at 34.7% and FCF margin at 19% - cash conversion is the softer part of the story"
+    ],
+    "risks": [
+     "Keytruda, the largest product, faces IRA price-setting (expected 2029) plus German reform pressure starting 2027 - high single-product concentration risk",
+     "Vaccines franchise is shrinking (Gardasil, Vaxneuvance, Bridion, Lagevrio, Dificid all lower) amid a contracting U.S. vaccine market",
+     "FCF conversion gap (P/FCF well above P/E) and stock down 13% from its 52-week high suggest the market may already be pricing in the pressure described above"
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-04",
+     "8-K 2026-11-18"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 48,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Merck",
+   "sector": "Health Care",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 48.0,
+    "valuation": 100.0,
+    "technical": 84.1,
+    "news_macro": 50.0,
+    "composite": 71.0
+   },
+   "technicals": {
+    "price": 138.86,
+    "regime": "above_200d",
+    "ma50": 142.48,
+    "ma200": 131.47,
+    "pct_vs_200d": 0.0562,
+    "ret_12m": 0.322,
+    "from_52w_high": -0.1151,
+    "stop": 132.17,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.5635,
+    "expected_target": 217.11,
+    "base_target": 129.33,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 70,
+    "anchor_composite": 71.0,
+    "anchor_price": 138.86,
+    "anchor_stop": 132.17,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-12-04",
+     "8-K 2026-11-18"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MRNA": {
+   "pm_call": "AVOID",
+   "conviction": 70,
+   "pm_summary": "Revenue is collapsing and losses are deep even as the company leans on new debt; the massive stock rally looks speculative and disconnected from a deteriorating business.",
+   "papers_brief": {
+    "headline": "Moderna's revenue collapse and deep losses persist; company now leaning on new debt, a CLO departure, and patent litigation defense",
+    "bullets": [
+     "Revenue down 39.9% y/y and down a cumulative 53.4% over 3 years, with operating margin at -158.1% and FCF margin at -106.2%, showing no path back to profitability yet in these metrics.",
+     "ROE of -32.6% confirms the business is still destroying equity value at scale, consistent with the post-pandemic COVID vaccine demand drop-off.",
+     "Capital structure now includes 0.00% convertible notes due 2032 plus a secured Credit and Guaranty Agreement with Ares Capital (amended Nov 2026) — company is actively managing liquidity/dilution levers rather than rely…",
+     "Chief Legal Officer Shannon Klinger is retiring (transition through March 2027), adding leadership-transition risk at a sensitive time with multiple active patent suits.",
+     "CureVac has filed three separate infringement suits (UPC Hague, Barcelona Commercial Court, Swiss Federal Patent Court) in 2026 over core mRNA manufacturing/composition patents — unspecified damages sought in each."
+    ],
+    "risks": [
+     "Multiple unresolved CureVac patent suits across three jurisdictions targeting core mRNA tech could result in damages, royalties, or injunctions.",
+     "Convertible notes (0% coupon) plus a secured Ares credit facility raise refinancing/dilution risk if cash flow doesn't improve before 2032 maturity.",
+     "CLO departure during active, multi-front IP litigation adds execution/continuity risk in legal strategy."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-06",
+     "8-K 2026-11-16",
+     "8-K 2026-11-13"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 22,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Moderna",
+   "sector": "Health Care",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 22.0,
+    "valuation": 50.0,
+    "technical": 88.0,
+    "news_macro": 50.0,
+    "composite": 46.4
+   },
+   "technicals": {
+    "price": 250.86,
+    "regime": "above_200d",
+    "ma50": 231.74,
+    "ma200": 122.32,
+    "pct_vs_200d": 1.0508,
+    "ret_12m": 6.769,
+    "from_52w_high": -0.112,
+    "stop": 199.29,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 70,
+    "anchor_composite": 46.4,
+    "anchor_price": 250.86,
+    "anchor_stop": 199.29,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-06",
+     "8-K 2026-11-16",
+     "8-K 2026-11-13"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MSFT": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Cloud growth is strong, but free cash flow is growing much slower than profits as AI spending ramps, and the stock is priced at a level that assumes no slowdown in that gap.",
+   "papers_brief": {
+    "headline": "MSFT: Azure +48% and Cloud +30% remain strong, but FCF conversion lags op margin and valuation is stretched at 51x FCF",
+    "bullets": [
+     "Microsoft Cloud revenue +30% to $63.9B; Azure +48%; commercial RPO +73% to $677B — growth is accelerating, not decelerating",
+     "Gap between 46.8% operating margin and 20.2% FCF margin signals heavy AI capex/working-capital drag on cash generation",
+     "Legacy lines soft: Windows OEM/devices -22%, Xbox content/services -2%, partially offsetting cloud strength",
+     "Stock trades at 50.7x P/FCF and 25.4x P/E despite sitting 18.2% below its 52-week high",
+     "Filings show routine governance items only: director Emma Walmsley not standing for re-election (no stated disagreement); no new financial guidance disclosed"
+    ],
+    "risks": [
+     "FCF margin (20.2%) well below operating margin (46.8%) — if AI capex keeps rising, FCF growth could fail to keep pace with the priced growth rate",
+     "Windows OEM (-22%) and Xbox (-2%) declines show non-cloud segments shrinking, adding mix pressure",
+     "At ~51x P/FCF, any deceleration from the current 30-48% cloud growth rates would compress the multiple materially"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-09",
+     "8-K 2026-11-05"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 60,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "51"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Microsoft",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 60.0,
+    "valuation": 50.0,
+    "technical": 65.9,
+    "news_macro": 50.0,
+    "composite": 57.2
+   },
+   "technicals": {
+    "price": 466.63,
+    "regime": "above_200d",
+    "ma50": 495.65,
+    "ma200": 450.47,
+    "pct_vs_200d": 0.0359,
+    "ret_12m": -0.0415,
+    "from_52w_high": -0.1655,
+    "stop": 431.88,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.6774,
+    "expected_target": 150.53,
+    "base_target": 147.64,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 57.2,
+    "anchor_price": 466.63,
+    "anchor_stop": 431.88,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-09",
+     "8-K 2026-11-05"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "MU": {
+   "pm_call": "SOON",
+   "conviction": 55,
+   "pm_summary": "Record profits on an AI memory boom, but memory is a notoriously boom-bust business and current 87% gross margins are unprecedented — wait for the cycle to prove durable.",
+   "papers_brief": {
+    "headline": "Micron posts record FQ1'27 on AI memory supercycle; margins hit all-time highs while stock still trades 38% below its 52-week peak and 10x…",
+    "bullets": [
+     "FQ1'27 revenue $63.61B, up 366% YoY and 17% QoQ; GAAP net income $47.21B; gross margin expanded to 87% from 56% a year ago",
+     "Guided FQ2'27 to another record: revenue $68.0B ±$1.5B, gross margin ~87%, EPS $43.15 ±$1.00 - no sign of near-term deceleration",
+     "Shifting mix toward multi-year take-or-pay strategic customer agreements with price bands; management says even floor pricing should exceed any past peak quarterly margin, aiming to smooth the next cycle",
+     "Capital return stepped up: Board added $36.0B to buyback authorization (funded by the quarter's $36.52B adjusted FCF); dividend held at $0.15/share; still spent $11.73B on capex (Idaho, Virginia, Marcy NY) this quarter…",
+     "Cash pile reached $119.15B; operating cash flow $48.25B vs $8.41B a year ago - balance sheet now extremely liquid"
+    ],
+    "risks": [
+     "Memory is historically boom-bust; current 87% gross margins are unprecedented and vulnerable if AI-driven demand cools or industry supply catches up",
+     "DRAM ASPs rose ~250% YoY this cycle - pricing can reverse just as sharply as it rose, and much of the revenue/EPS beat is price-driven, not volume-driven",
+     "Heavy ongoing capex commitments across new US fabs could pressure free cash flow if demand growth decelerates before new capacity is absorbed"
+    ],
+    "filings_used": [
+     "10-Q 2026-12-18",
+     "8-K 2026-12-17"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 82,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Micron Technology",
+   "sector": "Information Technology",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 82.0,
+    "valuation": 50.0,
+    "technical": 52.0,
+    "news_macro": 40.0,
+    "composite": 62.2
+   },
+   "technicals": {
+    "price": 760.19,
+    "regime": "below_200d",
+    "ma50": 776.24,
+    "ma200": 810.04,
+    "pct_vs_200d": -0.0615,
+    "ret_12m": 1.7516,
+    "from_52w_high": -0.3943,
+    "stop": 625.63,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [
+    "Trump will let China chip export curbs become law, restricting NVDA/AMD/MU sales into China.",
+    "Open-market insider trade reported on SEC Form 4."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 55,
+    "anchor_composite": 62.2,
+    "anchor_price": 760.19,
+    "anchor_stop": 625.63,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-12-18",
+     "8-K 2026-12-17"
+    ],
+    "seen_filings": [
+     "0001354116-26-000004"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "NKE": {
+   "pm_call": "SOON",
+   "conviction": 45,
+   "pm_summary": "Valuation looks genuinely cheap, but revenue is still falling and the turnaround plan just got longer and costlier — wait for actual sales stabilization before buying the dip.",
+   "papers_brief": {
+    "headline": "Nike's turnaround is costly and slow: Q1 FY27 revenue fell 4% again, margins held, but new $1B restructuring extends through FY31",
+    "bullets": [
+     "Q1 FY27 revenue fell to $11.2B from $11.7B (-4% reported, -5% FX-neutral), continuing the multi-year slide (3yr revenue CAGR -3.2%)",
+     "Gross margin actually improved 60bps to 42.8% on lower warehousing/logistics costs — the margin story hasn't broken, countering the main bear thesis risk",
+     "New 'Pace' program adds ~$1.0B pre-tax restructuring charges (on top of $0.3B already taken in FY26), running through FY31, plus a 3-region reorg by FY28 — turnaround is getting more expensive, not less",
+     "Inventory rose 5% to $7.8B even as sales fell, and NIKE Direct revenue dropped to $4.1B from $4.5B as markdowns continue to clear channel",
+     "Greater China (traffic decline, heavy promotions, excess inventory) and Converse reset are both explicitly flagged to extend beyond FY27, with no fixed end date given"
+    ],
+    "risks": [
+     "Revenue is still declining on a reported basis (-4% in Q1 FY27), directly testing the thesis rule that assumes flat-to-positive top line",
+     "$1B+ of new charges through FY31 signal a longer, costlier fix than the original March 2026 plan implied — execution risk on timing/scope",
+     "Greater China and Converse problems are structural and open-ended per management's own language ('extend beyond fiscal 2027')"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-02",
+     "8-K 2026-12-17",
+     "8-K 2026-11-19"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 42,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Nike",
+   "sector": "Materials",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 42.0,
+    "valuation": 82.1,
+    "technical": 12.0,
+    "news_macro": 50.0,
+    "composite": 48.8
+   },
+   "technicals": {
+    "price": 33.29,
+    "regime": "below_200d",
+    "ma50": 36.22,
+    "ma200": 41.0,
+    "pct_vs_200d": -0.188,
+    "ret_12m": -0.4194,
+    "from_52w_high": -0.5139,
+    "stop": 29.81,
+    "stop_method": "atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.3214,
+    "expected_target": 43.99,
+    "base_target": 38.1,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "held",
+    "proposed_call": "AVOID",
+    "proposed_conviction": 60,
+    "reason": "no material trigger (conviction move < 10 or not backed by a 3-pt composite move, composite move < 10, no new filing, price within 10%, stop and 200d regime intact)",
+    "anchor_call": "SOON",
+    "anchor_conviction": 45,
+    "anchor_composite": 48.8,
+    "anchor_price": 33.29,
+    "anchor_stop": 29.81,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-02",
+     "8-K 2026-12-17",
+     "8-K 2026-11-19"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-26T21:44:30Z"
+   }
+  },
+  "NVDA": {
+   "pm_call": "SOON",
+   "conviction": 60,
+   "pm_summary": "Still the AI chip leader with huge upside on valuation, but the stock is in a confirmed downtrend (below its 200-day average, down 25% over a year) — wait for the chart to repair before buying.",
+   "papers_brief": {
+    "headline": "NVDA: growth still accelerating (Q3 rev +103% y/y) but balance sheet is now deep in vendor financing and a CEO resignation/reinstatement su…",
+    "bullets": [
+     "Q3 FY27 revenue $115.8B, up 20% sequentially and 103% y/y; gross margin held at 74.8% (vs 75.0% last quarter, 73.4% a year ago) — no margin compression yet.",
+     "Rubin systems began production shipments in Q3, layered on top of still-ramping Blackwell demand; company says demand continues to outpace supply.",
+     "Supply/capacity commitments jumped to $390B with $8B prepaid to suppliers; equity investments in the ecosystem now $114B plus $20B more committed, plus up to $105B in infrastructure guarantees (SB Energy/OpenAI, 20-yr l…",
+     "8-K discloses CEO Jensen Huang's recent resignation and reinstatement, which the 10-Q says drew media coverage and shareholder concern and raises succession/key-person risk.",
+     "Filing flags neoclouds specifically as facing delays in capital raising, land/power, and financing — a leading indicator to watch for any slowdown in the demand pipeline NVDA is underwriting."
+    ],
+    "risks": [
+     "Circular-financing structure: equity stakes, cloud-capacity commitments, and infrastructure guarantees to the same customer ecosystem buying NVDA's chips could mask true end-deman…",
+     "Neocloud/frontier-lab customers explicitly flagged as facing funding and infrastructure delays, which could push out revenue even with no change in underlying chip demand.",
+     "CEO resignation-and-reinstatement episode is an unresolved governance/succession risk the company itself called out as affecting morale and investor confidence."
+    ],
+    "filings_used": [
+     "10-Q 2026-12-09",
+     "8-K 2026-12-09"
+    ],
+    "thesis_status": "watch",
+    "stance": "positive",
+    "fundamental_score": 80,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "115.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Nvidia",
+   "sector": "Information Technology",
+   "engine_list": "wait",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 80.0,
+    "valuation": 100.0,
+    "technical": 19.5,
+    "news_macro": 40.0,
+    "composite": 69.9
+   },
+   "technicals": {
+    "price": 141.83,
+    "regime": "below_200d",
+    "ma50": 167.21,
+    "ma200": 198.07,
+    "pct_vs_200d": -0.2839,
+    "ret_12m": -0.2504,
+    "from_52w_high": -0.4172,
+    "stop": 120.2,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 1.0437,
+    "expected_target": 289.86,
+    "base_target": 93.42,
+    "outside_model_range": false
+   },
+   "news": [
+    "Megaspeed given until February to respond to criminal charges, keeping Nvidia chip-smuggling probe in focus.",
+    "Trump will let China chip export curbs become law, restricting NVDA/AMD/MU sales into China.",
+    "Singapore criminal charges over illicit Nvidia chip transshipment highlight enforcement risk around China export controls."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 60,
+    "anchor_composite": 69.9,
+    "anchor_price": 141.83,
+    "anchor_stop": 120.2,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-12-09",
+     "8-K 2026-12-09"
+    ],
+    "seen_filings": [
+     "0001696841-26-000022"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "ORLY": {
+   "pm_call": "AVOID",
+   "conviction": 50,
+   "pm_summary": "Growth is decelerating while the stock still trades near 45 times free cash flow, a gap that needs the business to accelerate, not slow down, to be justified.",
+   "papers_brief": {
+    "headline": "ORLY: growth is decelerating (6.4% vs 7.3% 3yr) while valuation stays rich (44.7x FCF); filing excerpt lacked hard Q3 numbers to confirm FC…",
+    "bullets": [
+     "Revenue growth slowed to 6.4% y/y vs 7.3% 3yr CAGR; FCF margin of 9.0% trails operating margin of 19.5% by a wide margin, the gap the bear thesis flags.",
+     "Valuation remains stretched: P/E 28.0x, P/FCF 44.7x, EV/EBIT 22.2x, even with shares down 13.1% from the 52-week high.",
+     "Macro demand driver softened: U.S. miles driven rose only 0.5% YTD through Aug 2026 vs 0.9% for full-year 2025, per the filing's own data.",
+     "Store count grew to 6,595 US/Puerto Rico, 134 Mexico, 29 Canada locations, but this 10-Q excerpt cut off before Q3 sales, margin, or cash-flow figures appeared.",
+     "No new legal proceedings and no material changes to risk factors disclosed this quarter."
+    ],
+    "risks": [
+     "Thesis requires FCF/net income conversion to improve over the next four quarters; current 9.0% FCF margin vs 19.5% operating margin is a wide starting gap.",
+     "Thesis requires FCF to grow ~3x faster than revenue; top-line deceleration (6.4% vs 7.3% 3yr) makes that bar harder to clear.",
+     "Filing excerpt did not include current ratio data needed to check the liquidity-strain trigger in the bear thesis."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-06"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 47,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "44.7"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "O'Reilly Automotive",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 47.0,
+    "valuation": 28.4,
+    "technical": 42.7,
+    "news_macro": 50.0,
+    "composite": 40.9
+   },
+   "technicals": {
+    "price": 89.67,
+    "regime": "below_200d",
+    "ma50": 90.7,
+    "ma200": 89.7,
+    "pct_vs_200d": -0.0003,
+    "ret_12m": -0.0261,
+    "from_52w_high": -0.1218,
+    "stop": 85.71,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.216,
+    "expected_target": 70.3,
+    "base_target": 49.55,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 50,
+    "anchor_composite": 40.9,
+    "anchor_price": 89.67,
+    "anchor_stop": 85.71,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-06"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "PEP": {
+   "pm_call": "CLOSE",
+   "conviction": 60,
+   "pm_summary": "Growth has slowed to a crawl, the stock is stuck below its long-term trend line, and new tax and litigation overhangs add risk without any offsetting catalyst - time to exit.",
+   "papers_brief": {
+    "headline": "PepsiCo: growth staying positive but slim (2.3% y/y), filings offer little new detail this quarter",
+    "bullets": [
+     "Revenue growth 2.3% y/y, 3-yr CAGR 2.8% — still positive, so the 'flat/negative TTM growth' thesis break hasn't triggered, but the trend is modest.",
+     "Gross margin 54.1% and operating margin 12.2% remain solid; ROE of 40.4% reflects a high-return, capital-light model.",
+     "FCF margin 8.2% but stock trades at P/FCF 24.8x and P/E 23.1x — valuation is not cheap for the growth rate shown; no FCF dollar figures given in this excerpt to confirm or deny a y/y decline.",
+     "New 2026 OECD global minimum tax (15%) is now raising PepsiCo's income tax provision in multiple jurisdictions, a direct hit to net income not yet quantified in the excerpt.",
+     "10-Q MD&A revenue/volume detail tables were truncated in this excerpt — the actual quarter's volume and segment results aren't available to verify trend direction."
+    ],
+    "risks": [
+     "OECD global minimum tax raised the tax provision starting 2026; magnitude not disclosed here, could pressure EPS further.",
+     "Baltimore plastics-pollution public nuisance claim was dismissed but plaintiffs filed an appeal (Aug 2026) — ongoing litigation overhang.",
+     "Commodity, tariff, and supply chain cost inflation (incl. Middle East-related disruption) could compress margins if not passed through to customers."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-08",
+     "8-K 2026-10-16",
+     "8-K 2026-10-08"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 50,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "23.1"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "PepsiCo",
+   "sector": "Consumer Staples",
+   "engine_list": "sell",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 50.0,
+    "valuation": 69.3,
+    "technical": 31.4,
+    "news_macro": 50.0,
+    "composite": 52.1
+   },
+   "technicals": {
+    "price": 141.93,
+    "regime": "below_200d",
+    "ma50": 138.79,
+    "ma200": 142.25,
+    "pct_vs_200d": -0.0022,
+    "ret_12m": -0.0122,
+    "from_52w_high": -0.1723,
+    "stop": 135.89,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.1933,
+    "expected_target": 169.37,
+    "base_target": 165.04,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "CLOSE",
+    "anchor_conviction": 60,
+    "anchor_composite": 52.1,
+    "anchor_price": 141.93,
+    "anchor_stop": 135.89,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-08",
+     "8-K 2026-10-16",
+     "8-K 2026-10-08"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "PG": {
+   "pm_call": "CLOSE",
+   "conviction": 60,
+   "pm_summary": "Growth is quietly decelerating and the stock now trades above what our valuation model says it's worth, with no clear catalyst to reverse either trend.",
+   "papers_brief": {
+    "headline": "P&G filings excerpts are mostly boilerplate; underlying metrics show steady but decelerating growth, no bear-case trigger yet",
+    "bullets": [
+     "Filing excerpts are thin: the 10-Q MD&A text cuts off before showing actual Q1 FY27 net sales/segment figures, and both 8-Ks are cover pages with no event detail disclosed.",
+     "Revenue grew 3.3% y/y (latest annual) but 3-yr CAGR is only 2.0%, consistent with a mature, slow-growth staples business rather than accelerating or contracting.",
+     "Profitability stays strong: 22.7% operating margin, 17.4% FCF margin, ROE 29.5% - no evidence in these filings of the FCF conversion breakdown the bear case needs.",
+     "Valuation is full at 25.3x earnings / 26.8x FCF with the stock only 1.8% off its 52-week high, leaving little margin for error if growth slows further.",
+     "No new legal proceedings or risk factor changes disclosed this quarter; company reiterates standard FY26 10-K risk language (tariffs, FX, competition, input costs)."
+    ],
+    "risks": [
+     "3-yr revenue CAGR of 2.0% vs. latest 3.3% y/y signals deceleration risk toward the negative-growth trigger that would validate the bear case.",
+     "Rich multiple (25x earnings, 27x FCF) offers little cushion if growth or margins disappoint.",
+     "Available filing excerpts lack actual quarterly sales/EPS detail, limiting ability to confirm current-period trend from primary sources."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-22",
+     "8-K 2026-11-03",
+     "8-K 2026-11-02"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 60,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "25.3",
+     "26.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Procter & Gamble",
+   "sector": "Health Care",
+   "engine_list": "sell",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 60.0,
+    "valuation": 43.1,
+    "technical": 79.6,
+    "news_macro": 50.0,
+    "composite": 57.9
+   },
+   "technicals": {
+    "price": 176.49,
+    "regime": "above_200d",
+    "ma50": 168.69,
+    "ma200": 151.89,
+    "pct_vs_200d": 0.1619,
+    "ret_12m": 0.2326,
+    "from_52w_high": -0.0098,
+    "stop": 168.42,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.0689,
+    "expected_target": 164.32,
+    "base_target": 162.32,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "CLOSE",
+    "anchor_conviction": 60,
+    "anchor_composite": 57.9,
+    "anchor_price": 176.49,
+    "anchor_stop": 168.42,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-22",
+     "8-K 2026-11-03",
+     "8-K 2026-11-02"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "PLTR": {
+   "pm_call": "AVOID",
+   "conviction": 58,
+   "pm_summary": "Phenomenal growth, but the stock trades at over 300x earnings while contract bookings grew far slower than revenue — priced for perfection with no room for a stumble.",
+   "papers_brief": {
+    "headline": "PLTR crosses $2B/quarter with 96% revenue growth; US commercial now bigger than US government for the first time",
+    "bullets": [
+     "Q3 revenue $2.313B, +96% y/y, +20% q/q, first quarter over $2B; FY26 guidance raised to $8.53-8.534B revenue and adj. FCF of $4.8-5.0B.",
+     "US commercial revenue ($984M, +148% y/y, +29% q/q) overtook US government revenue ($953M) for the first time in company history; US comm remaining deal value $6.517B, +79% y/y.",
+     "Profitability scaling fast: GAAP operating margin 47%, adjusted operating margin 62%, GAAP net margin 49%, Rule of 40 score of 158.",
+     "Fortress balance sheet with $10.4B cash and Treasuries; top-20 customer average revenue grew to $146M from $83M y/y (+76%), showing deep account expansion.",
+     "Closed TCV of $2.918B grew only 6% y/y vs. 96% revenue growth - a gap worth monitoring as a leading indicator for future bookings."
+    ],
+    "risks": [
+     "Closed total contract value grew just 6% y/y while revenue grew 96%, a bookings/revenue gap that could signal future growth deceleration.",
+     "Valuation is extreme (P/E 308x, P/FCF 238x) near 52-week highs, leaving no margin for any growth disappointment.",
+     "Government still ~49-51% of revenue; large agency contracts are subject to budget cycles, procurement delays, and policy shifts outside Palantir's control."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-03",
+     "8-K 2026-11-02"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 90,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Palantir Technologies",
+   "sector": "Information Technology",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "BUY",
+   "scores": {
+    "fundamental": 90.0,
+    "valuation": 50.0,
+    "technical": 71.6,
+    "news_macro": 50.0,
+    "composite": 70.3
+   },
+   "technicals": {
+    "price": 208.16,
+    "regime": "above_200d",
+    "ma50": 180.58,
+    "ma200": 158.92,
+    "pct_vs_200d": 0.3099,
+    "ret_12m": 0.0723,
+    "from_52w_high": -0.0224,
+    "stop": 180.48,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "held",
+    "proposed_call": "SOON",
+    "proposed_conviction": 50,
+    "reason": "no material trigger (conviction move < 10 or not backed by a 3-pt composite move, composite move < 10, no new filing, price within 10%, stop and 200d regime intact)",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 58,
+    "anchor_composite": 70.3,
+    "anchor_price": 208.16,
+    "anchor_stop": 180.48,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-03",
+     "8-K 2026-11-02"
+    ],
+    "seen_filings": [
+     "0001823940-26-000016",
+     "0001823952-26-000028"
+    ],
+    "since": "2026-12-26T21:44:30Z"
+   }
+  },
+  "SHW": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Sales growth is increasingly coming from acquisitions and price hikes rather than real volume, and the stock trades at a valuation that assumes that growth is organic and durable.",
+   "papers_brief": {
+    "headline": "SHW's 7-8% sales growth is mostly Suvinil + price; organic volume is low-single digit and adj. EPS growth is decelerating",
+    "bullets": [
+     "Q3 sales +7.9%, YTD +7.4%, but driven largely by the Suvinil acquisition and mid-single-digit pricing — underlying volume growth is only low-single digit",
+     "Consumer Brands Group sales +21.7% (Q3)/+20.8% (YTD) almost entirely from Suvinil + FX; North America demand in that segment is still soft",
+     "Adjusted diluted EPS growth decelerated sharply to +1.1% in Q3 vs +5.1% YTD, a warning sign on margins even as headline sales accelerate",
+     "Operating cash flow rose to $2.591B YTD (from $2.359B) but cash on hand is only $264.2M; company just signed/amended two credit facilities (Nov 2, Nov 30) to add liquidity capacity",
+     "Still priced for more than this: 32.3x earnings / 31.3x FCF despite revenue CAGR of just 2.1% over 3 years — valuation hasn't caught up to the deceleration"
+    ],
+    "risks": [
+     "Growth is increasingly M&A- and price-driven (Suvinil, mid-single-digit pricing) rather than organic volume, weakening the case for the bull-case growth rate",
+     "Cash balance of just $264.2M against a $19.3B revenue base; new credit agreements in Nov 2026 suggest management wants more liquidity cushion for buybacks/dividends",
+     "New residential paint stores volume down low-single digit and North America Consumer Brands demand soft — underlying end-market weakness persists"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-27",
+     "8-K 2026-11-30",
+     "8-K 2026-11-02"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 55,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "32.3",
+     "31.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Sherwin-Williams",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 55.0,
+    "valuation": 50.0,
+    "technical": 71.5,
+    "news_macro": 50.0,
+    "composite": 56.3
+   },
+   "technicals": {
+    "price": 346.83,
+    "regime": "above_200d",
+    "ma50": 346.04,
+    "ma200": 331.84,
+    "pct_vs_200d": 0.0452,
+    "ret_12m": 0.0703,
+    "from_52w_high": -0.0819,
+    "stop": 323.88,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.3825,
+    "expected_target": 214.16,
+    "base_target": 152.54,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 56.3,
+    "anchor_price": 346.83,
+    "anchor_stop": 323.88,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-27",
+     "8-K 2026-11-30",
+     "8-K 2026-11-02"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "SYY": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Weak fundamentals (thin 3.7% operating margin) paired with fresh debt issuance to fund a corporate restructuring is the wrong combination to own for the long haul.",
+   "papers_brief": {
+    "headline": "Sysco restructured into a holding company and just raised fresh debt (notes offering, new credit facility) — leverage is the thing to watch",
+    "bullets": [
+     "Oct 2026 8-Ks show corporate reorg (new entity 'Sysco Holdings Corporation') plus a notes offering (Oct 6) and a revolving credit joinder (Oct 25) — net effect is more debt on the balance sheet",
+     "Metrics show thin profitability for a staples distributor: operating margin only 3.7%, FCF margin just 2.3%, despite revenue growth of 3.9% (3yr CAGR 3.5%)",
+     "ROE of 65.9% is a leverage artifact, not operating strength — equity base is small relative to debt, so rising rates/debt load can erode this quickly",
+     "Stock is 14.7% off its 52-week high; valuation (P/E 21.9x, P/FCF 19.9x, EV/EBIT 15.9x) isn't pricing in margin/leverage risk",
+     "Filing excerpts are thin on actual operating results — no revenue, margin, or segment detail provided in this 8-K batch, only corporate/debt mechanics"
+    ],
+    "risks": [
+     "New notes offering and credit facility joinder (Oct 2026) directly support the thesis risk of rising leverage squeezing FCF",
+     "Operating margin at 3.7% leaves little room for error; any further compression removes the profitability lever needed to justify FCF growth",
+     "Thesis flags a data discrepancy around the $84.55B revenue figure — next 10-K could confirm materially weaker trailing growth than assumed"
+    ],
+    "filings_used": [
+     "8-K 2026-10-29",
+     "8-K 2026-10-06"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 42,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "19.9",
+     "15.9"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Sysco",
+   "sector": "Consumer Staples",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 42.0,
+    "valuation": 67.3,
+    "technical": 47.1,
+    "news_macro": 50.0,
+    "composite": 51.4
+   },
+   "technicals": {
+    "price": 78.58,
+    "regime": "below_200d",
+    "ma50": 79.65,
+    "ma200": 79.26,
+    "pct_vs_200d": -0.0086,
+    "ret_12m": 0.062,
+    "from_52w_high": -0.1445,
+    "stop": 72.59,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": 0.1727,
+    "expected_target": 92.15,
+    "base_target": 106.37,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 51.4,
+    "anchor_price": 78.58,
+    "anchor_stop": 72.59,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "8-K 2026-10-29",
+     "8-K 2026-10-06"
+    ],
+    "seen_filings": [
+     "0001140361-26-048884"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "T": {
+   "pm_call": "BUY",
+   "conviction": 50,
+   "pm_summary": "The spectrum-charge margin hit looks like a one-time item rather than a trend break, and the stock is holding just above its long-term trend, so we keep this steady income holding for now.",
+   "papers_brief": {
+    "headline": "AT&T's Q3 margin compressed sharply (19.9%→12.7%) on a spectrum-strategy charge, with debt-funded spectrum buy pushing up interest expense",
+    "bullets": [
+     "Q3 2026 operating margin fell to 12.7% from 19.9% a year ago; nine-month margin held better at 18.7% vs 19.9%, so the hit looks mostly Q3-specific (spectrum reprioritization charge).",
+     "Interest expense rising and management says it will 'remain elevated' due to debt issued for a recent spectrum acquisition, partly offset by capitalized interest while those assets aren't yet in service.",
+     "Mexico wireless business now classified held-for-sale, adding noise to taxes (Q3 effective tax rate spiked to 51.6% vs 9.2% a year ago) — likely a step toward portfolio simplification.",
+     "New 3-segment structure (Advanced Connectivity, Legacy, Latin America) gives cleaner visibility into fiber/5G growth vs. the shrinking copper legacy base.",
+     "Valuation remains undemanding: P/E 7.25x, P/FCF 8.19x, ROE 17.4%, FCF margin 15.5%, stock 19.7% off its 52-week high — filings don't show buyback/dividend detail in this excerpt set."
+    ],
+    "risks": [
+     "Debt-funded spectrum acquisition keeps interest expense structurally higher, pressuring free cash flow if capex for fiber/5G build-out doesn't moderate.",
+     "Q3 operating margin compression (19.9%→12.7%) needs to be confirmed as one-time; repeat quarters at that level would be a real deterioration.",
+     "Mexico wireless divestiture (held-for-sale) and prior DIRECTV exit show AT&T still reshaping its portfolio — execution risk on any further sale terms not yet disclosed."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-21",
+     "8-K 2026-12-09",
+     "8-K 2026-10-21"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "AT&T",
+   "sector": "Communication Services",
+   "engine_list": "buy",
+   "held": true,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 50.0,
+    "technical": 56.0,
+    "news_macro": 50.0,
+    "composite": 54.4
+   },
+   "technicals": {
+    "price": 24.44,
+    "regime": "above_200d",
+    "ma50": 22.45,
+    "ma200": 24.19,
+    "pct_vs_200d": 0.0102,
+    "ret_12m": -0.0008,
+    "from_52w_high": -0.1698,
+    "stop": 22.92,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "BUY",
+    "anchor_conviction": 50,
+    "anchor_composite": 54.4,
+    "anchor_price": 24.44,
+    "anchor_stop": 22.92,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-21",
+     "8-K 2026-12-09",
+     "8-K 2026-10-21"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "TMO": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Growth reaccelerated, but a chunk of the margin improvement came from one-time items like tariff refunds, and the stock already trades at 40x earnings for that mixed quality of beat.",
+   "papers_brief": {
+    "headline": "Q3 growth reaccelerated to 9% (6% organic) with margin expansion, but valuation (40x P/E) and one-time boosts cloud the picture",
+    "bullets": [
+     "Q3 2026 revenue +9% reported, +6% organic (vs 3yr CAGR of -0.3% in trailing metrics); pharma/biotech demand described as 'very strong', reversing prior sluggishness.",
+     "GAAP operating margin rose to 18.6% in Q3 (+1.2pt) and 17.7% for nine months (+0.7pt), but gains include tariff refunds, contingent-consideration credits, and a gain on the microbiology business sale - not all structura…",
+     "Valuation remains stretched: P/E 39.6x, P/FCF 42.3x, EV/EBIT 37.7x against 12.6% ROE and 17.4% operating margin; stock is only 1.2% off its 52-week high.",
+     "Capital allocation active: acquired Clario (clinical trial data) in March 2026 and the Solventum filtration/separation business in Sept 2025; divested microbiology unit to Astorg in Aug 2026.",
+     "Filing excerpts don't disclose FCF growth directly, so the engine's ~25.85% bull-case FCF growth assumption can't be verified or refuted from this data; only FCF margin (14.1%) is available."
+    ],
+    "risks": [
+     "Margin expansion is partly driven by non-recurring items (tariff refunds, contingent-consideration credits, divestiture gain) that may not repeat.",
+     "Academic and government end market was flat in both Q3 and nine-month periods, a funding-sensitive channel worth monitoring.",
+     "Premium 40x earnings multiple leaves little room for error if the 6% organic growth rate doesn't hold up."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-30"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Thermo Fisher",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 50.0,
+    "technical": 80.8,
+    "news_macro": 50.0,
+    "composite": 59.4
+   },
+   "technicals": {
+    "price": 728.27,
+    "regime": "above_200d",
+    "ma50": 695.24,
+    "ma200": 579.21,
+    "pct_vs_200d": 0.2574,
+    "ret_12m": 0.2558,
+    "from_52w_high": 0.0,
+    "stop": 658.73,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.5688,
+    "expected_target": 314.03,
+    "base_target": 337.48,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 59.4,
+    "anchor_price": 728.27,
+    "anchor_stop": 658.73,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-30",
+     "8-K 2026-10-30"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "TMUS": {
+   "pm_call": "SOON",
+   "conviction": 55,
+   "pm_summary": "Fundamentals are strong and the growth story (fiber, satellite, UScellular) is intact, but the stock is still below its 200-day trend and down over the past year, so we'd rather wait for price confirmation before buying.",
+   "papers_brief": {
+    "headline": "TMUS executing multi-front expansion (UScellular, fiber JV, satellite JV) while reiterating 2026 guidance; valuation still cheap vs. history",
+    "bullets": [
+     "Revenue growth accelerated to 8.5% y/y with 20.7% operating margin and 20.4% FCF margin, reflecting UScellular integration and premium subscriber mix.",
+     "UScellular deal targets $1.2B annual run-rate synergies ($950M opex, $250M capex); ~$2.6B total integration costs expected, mostly by end of FY2027.",
+     "New fiber JV with Oak Hill (~$2.0B for 50% stake, GoNetspeed/Greenlight) and a three-way satellite/spectrum JV with AT&T and Verizon expand the growth map beyond core wireless.",
+     "Management reiterated 2026 guidance at UBS conference (Dec 7) and flagged rising device subsidies in 2027 from premium plan push and OEM price increases—watch margin impact.",
+     "Stock is 24.6% off its 52-week high despite 18.6% ROE and 16.3x P/E / 10x P/FCF, suggesting sentiment lag vs. fundamentals; filings show no red flags on core execution."
+    ],
+    "risks": [
+     "Rising device subsidies in 2027 (premium mix + OEM price hikes) could pressure near-term margins despite subscriber quality gains.",
+     "Multiple concurrent integrations (UScellular, Ka'ena/Mint, fiber JV, satellite JV) raise execution/complexity risk and ongoing merger-related cash costs.",
+     "Heavy debt load (notes due out to 2070) and risk-factor language on cyberattacks/regulatory complexity are present but not quantified as changed this quarter."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-08",
+     "8-K 2026-12-08"
+    ],
+    "thesis_status": "intact",
+    "stance": "positive",
+    "fundamental_score": 74,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "T-Mobile US",
+   "sector": "Communication Services",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 74.0,
+    "valuation": 50.0,
+    "technical": 25.7,
+    "news_macro": 50.0,
+    "composite": 54.7
+   },
+   "technicals": {
+    "price": 172.89,
+    "regime": "below_200d",
+    "ma50": 162.36,
+    "ma200": 179.4,
+    "pct_vs_200d": -0.0363,
+    "ret_12m": -0.1254,
+    "from_52w_high": -0.2307,
+    "stop": 163.31,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "SOON",
+    "anchor_conviction": 55,
+    "anchor_composite": 54.7,
+    "anchor_price": 172.89,
+    "anchor_stop": 163.31,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-28",
+     "8-K 2026-12-08",
+     "8-K 2026-12-08"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "UNP": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "This quarter's strong headline numbers were mostly fuel-cost pass-through rather than real volume growth, and the stock is expensive for a business with multi-year stagnant underlying demand.",
+   "papers_brief": {
+    "headline": "UNP posted record Q3 results (EPS +16%, OR 59.1%) but growth was fuel-surcharge heavy and FCF conversion still lags rich 31x P/FCF valuation",
+    "bullets": [
+     "Q3 2026: operating revenue +15% to $7.2B, EPS $3.49 (+16%), net income $2.1B — but much of the headline gain was fuel surcharge pass-through (surcharge revenue $1.2B vs $602M a year ago).",
+     "Underlying demand genuinely improved: freight revenue ex-fuel surcharge +6%, carloads +6% in Q3 (vs only 3% YTD), driven by intermodal (+11%) and grain shipments.",
+     "Operating ratio improved only 10bps to 59.1% despite 6% volume growth; fuel price alone was a 140bps headwind, masking core efficiency gains.",
+     "Capital plan set at $3.5B; FCF margin (22.4%) remains well below the 40.2% operating margin, underscoring the capex drag the thesis rule flags as a conversion problem.",
+     "Pending NS merger STB review adds a multi-quarter overhang; CFO Jennifer Hamann announced retirement, adding near-term leadership transition risk."
+    ],
+    "risks": [
+     "Trailing growth remains weak (3yr revenue CAGR -0.5%, 1.1% TTM) — Q3's +15% headline is largely fuel-cost pass-through, not real acceleration.",
+     "Valuation is stretched (P/E 24x, P/FCF 31x, EV/EBIT 20.7x) for a business showing near-stagnant underlying volume trends over multiple years.",
+     "NS merger review by the Surface Transportation Board is a binary, multi-quarter catalyst/risk not yet resolved."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-22",
+     "8-K 2026-10-22",
+     "8-K 2026-10-16"
+    ],
+    "thesis_status": "watch",
+    "stance": "neutral",
+    "fundamental_score": 56,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": []
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Union Pacific",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 56.0,
+    "valuation": 50.0,
+    "technical": 79.9,
+    "news_macro": 40.0,
+    "composite": 57.4
+   },
+   "technicals": {
+    "price": 290.1,
+    "regime": "above_200d",
+    "ma50": 294.29,
+    "ma200": 278.73,
+    "pct_vs_200d": 0.0408,
+    "ret_12m": 0.2389,
+    "from_52w_high": -0.0819,
+    "stop": 275.87,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.2996,
+    "expected_target": 203.17,
+    "base_target": 141.56,
+    "outside_model_range": true
+   },
+   "news": [
+    "China pulling back on infrastructure spending is a headwind for industrial/materials demand exposure (CAT, DE, LIN, CMI, UNP)."
+   ],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 57.4,
+    "anchor_price": 290.1,
+    "anchor_stop": 275.87,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-22",
+     "8-K 2026-10-22",
+     "8-K 2026-10-16"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "UPS": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "Sales are growing again but margins keep eroding and a goodwill write-down in Healthcare raises doubts about a unit management is counting on for future growth.",
+   "papers_brief": {
+    "headline": "UPS: top-line growth returned in Q3, but margins keep eroding and goodwill impairment hit Healthcare unit",
+    "bullets": [
+     "Q3 revenue +6.7% to $22.9B and 9-month revenue +4.2% to $66.9B, yet operating margin fell to 7.6% (Q3) and 5.9% (YTD) from 8.4%/8.2% a year ago.",
+     "9-month net income down 30.4% to $2.6B; $1.2B in Driver Choice separation costs and a $182M goodwill impairment in the Healthcare Logistics unit weighed on results.",
+     "Largest-customer volume cut >50% vs 2024 now complete; average daily package volume still down 4.2% (Q3) as revenue-quality actions trade volume for yield (rev/piece +7.7%).",
+     "Closed 47 facilities under Network of the Future/Efficiency Reimagined restructuring; returned $4.1B to shareholders via dividends in 9 months despite profit decline.",
+     "Metrics show revenue growth -2.6% y/y and 3yr CAGR -4.0% on an annual XBRL basis — a sharper contraction than the 10-Q's quarterly comp, underscoring base effects/mix shift risk."
+    ],
+    "risks": [
+     "Margin compression (down 230bps YTD) is structural so far — restructuring savings haven't offset cost inflation, aircraft lease costs, and Middle East network disruption.",
+     "Healthcare segment goodwill impairment signals integration/strategy risk in a unit (AHG) management is counting on for growth.",
+     "$270M of IEEPA tariff refunds sit as a liability pending pass-through to customers — a modest but real working-capital/legal overhang."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-05"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 38,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "22.9",
+     "66.9"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "UPS",
+   "sector": "Industrials",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "AVOID",
+   "scores": {
+    "fundamental": 38.0,
+    "valuation": 18.2,
+    "technical": 75.5,
+    "news_macro": 50.0,
+    "composite": 40.8
+   },
+   "technicals": {
+    "price": 115.13,
+    "regime": "above_200d",
+    "ma50": 109.36,
+    "ma200": 104.66,
+    "pct_vs_200d": 0.1,
+    "ret_12m": 0.1491,
+    "from_52w_high": -0.0595,
+    "stop": 105.13,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.3179,
+    "expected_target": 78.53,
+    "base_target": 65.84,
+    "outside_model_range": false
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 40.8,
+    "anchor_price": 115.13,
+    "anchor_stop": 105.13,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-04",
+     "8-K 2026-11-05"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "VZ": {
+   "pm_call": "AVOID",
+   "conviction": 55,
+   "pm_summary": "The stock is cheap, but three-year revenue growth of just 0.3% shows a business with essentially no growth engine — not the kind of long-term compounder this fund wants to own.",
+   "papers_brief": {
+    "headline": "Verizon's growth stays slow but steady: Q3 revenue up 1.5%, Consumer and Business both growing, valuation remains cheap at 12x earnings",
+    "bullets": [
+     "Q3 2026 consolidated revenue $34.3B, up 1.5% y/y; nine-month revenue $103.0B, up 1.2% y/y — modest but positive growth continues",
+     "Consumer segment (biggest piece) revenue $26.4B in Q3, up 1.3%; Business segment $7.0B, up 2.6% — both growing, Business slightly faster",
+     "Capex discipline: $11.9B spent through nine months, full-year 2026 guided to $16.0-16.5B, consistent with maintaining fiber/5G buildout without ramping spend",
+     "Valuation looks reasonable for the growth profile: P/E 11.99, P/FCF 10.49, FCF margin 14.6%, ROE 16.7%, trading just 1.4% off 52-week high",
+     "No material legal or risk-factor changes disclosed this quarter; international wireline/managed services business now held for sale, shifted out of Business segment"
+    ],
+    "risks": [
+     "Revenue growth remains very low (3yr CAGR only 0.3%), leaving little room for multiple expansion if growth doesn't accelerate",
+     "Segment reporting changes (new revenue disaggregation, Business segment restructuring for held-for-sale assets) make trend comparisons harder to track cleanly",
+     "Heavy capex commitment ($16-16.5B for 2026) continues to pressure free cash flow in a business already facing slow top-line growth"
+    ],
+    "filings_used": [
+     "10-Q 2026-10-29",
+     "8-K 2026-10-26"
+    ],
+    "thesis_status": "intact",
+    "stance": "neutral",
+    "fundamental_score": 58,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "34.3"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Verizon Communications",
+   "sector": "Communication Services",
+   "engine_list": "unclear",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 58.0,
+    "valuation": 50.0,
+    "technical": 70.2,
+    "news_macro": 50.0,
+    "composite": 57.2
+   },
+   "technicals": {
+    "price": 51.29,
+    "regime": "above_200d",
+    "ma50": 46.69,
+    "ma200": 47.04,
+    "pct_vs_200d": 0.0903,
+    "ret_12m": 0.2848,
+    "from_52w_high": -0.0075,
+    "stop": 48.64,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 55,
+    "anchor_composite": 57.2,
+    "anchor_price": 51.29,
+    "anchor_stop": 48.64,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-29",
+     "8-K 2026-10-26"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "WDC": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "Storage pricing is booming but it's a historically boom-bust cycle, and rising inventory/receivables plus a stock still below its 200-day line suggest this rally is fragile, not durable.",
+   "papers_brief": {
+    "headline": "Cloud/AI storage boom is driving explosive pricing-led growth, but gains look cyclical and stock already sits 55% below its high",
+    "bullets": [
+     "Q1 FY27 revenue +55% YoY to $4.38B; Cloud (88% of sales) up 54% on 20%+ exabyte growth plus ~25% higher average selling price per exabyte.",
+     "Gross margin jumped to 57.8% from 43.5% a year ago - company attributes the jump explicitly to an 'improved pricing environment,' not just volume.",
+     "Consumer revenue growth is pure pricing: ASP per exabyte up ~70% while exabytes shipped fell ~30% on demand softness from higher prices.",
+     "Customer concentration eased - top 10 customers now 64% of revenue vs 73% prior year; largest two customers at 14%/13% vs four customers near 12-16% before.",
+     "New $1.5B 5-year revolver signed Nov 2026; capex guided above the normal 4-6%-of-revenue range for the next two years to fund heads/media and automation investment."
+    ],
+    "risks": [
+     "Gross margin gains are pricing-driven in a historically boom-bust HDD market; any pricing reversal hits margin fast.",
+     "Inventory (+$269M) and receivables (+$206M) both rose as production ramped - risk of overbuilding if demand normalizes.",
+     "Prior-year net income included a non-recurring $611M Sandisk mark-to-market gain that will not repeat, distorting year-over-year comps."
+    ],
+    "filings_used": [
+     "10-Q 2026-10-23",
+     "8-K 2026-11-20",
+     "8-K 2026-11-16"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 62,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "4.38"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Western Digital",
+   "sector": "Information Technology",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 62.0,
+    "valuation": 50.0,
+    "technical": 52.0,
+    "news_macro": 50.0,
+    "composite": 55.2
+   },
+   "technicals": {
+    "price": 359.77,
+    "regime": "below_200d",
+    "ma50": 325.3,
+    "ma200": 427.98,
+    "pct_vs_200d": -0.1594,
+    "ret_12m": 1.0183,
+    "from_52w_high": -0.5502,
+    "stop": 277.5,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {},
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 55.2,
+    "anchor_price": 359.77,
+    "anchor_stop": 277.5,
+    "anchor_regime": "below_200d",
+    "anchor_filings": [
+     "10-Q 2026-10-23",
+     "8-K 2026-11-20",
+     "8-K 2026-11-16"
+    ],
+    "seen_filings": [],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  },
+  "WMT": {
+   "pm_call": "AVOID",
+   "conviction": 60,
+   "pm_summary": "Sales growth is strong, but the business converts almost none of its profit into actual cash (2% free cash flow margin vs 22% return on equity) while the stock trades at a price that assumes nothing ever goes wrong.",
+   "papers_brief": {
+    "headline": "Growth accelerated (comps strong, Sam's Club +9.8%) but FCF margin of just 2.1% vs 22% ROE and a 45x P/E leave no room for error.",
+    "bullets": [
+     "9-month net sales +6.0% y/y (vs +4.4% prior year), Q3 net sales +5.1% to $186.8B - growth trend improving, not decelerating as engine thesis feared.",
+     "Sam's Club U.S. comps +9.8% (Q3)/+8.2% (9mo); Walmart U.S. comps +3.4%/+3.6%, with eCommerce contributing ~5 points - omnichannel momentum intact.",
+     "Company collected ~$3.0B in tariff refunds over 9 months (booked as COGS reduction) but is reinvesting 'a significant portion' into price cuts, capping margin upside - operating margin still just 4.2%.",
+     "FCF margin (2.1%) is sharply lower than ROE (22%) and P/E (45x)/P/FCF (66x) - cash conversion is lagging reported profitability, the key engine concern.",
+     "New Walmart+/Sam's Club Plus bundled membership shifts profit between segments (helps Walmart US, hurts Sam's Club optically); Mexico tax law change (eff. Jan 2027) adds deferred-tax-asset uncertainty."
+    ],
+    "risks": [
+     "FCF margin of 2.1% vs 22% ROE shows cash generation well behind reported earnings quality - the core thesis-break risk.",
+     "Valuation (45x P/E, 66x P/FCF, 34x EV/EBIT) prices in flawless execution; any comp or margin miss could re-rate the stock sharply.",
+     "Tariff-refund-funded price investment is a one-time lever ($3.0B over 9mo) - ending it risks comps, continuing it caps margin expansion."
+    ],
+    "filings_used": [
+     "10-Q 2026-11-30"
+    ],
+    "thesis_status": "watch",
+    "stance": "negative",
+    "fundamental_score": 45,
+    "source": "claude_cli:claude-sonnet-5",
+    "status": "cached",
+    "validation": "valid",
+    "unverified_numbers": [
+     "186.8"
+    ]
+   },
+   "updated_at": "2026-12-28T06:53:58Z",
+   "company": "Walmart",
+   "sector": "Consumer Discretionary",
+   "engine_list": "avoid",
+   "held": false,
+   "call_source": "model",
+   "guard": null,
+   "deterministic_call": "SOON",
+   "scores": {
+    "fundamental": 45.0,
+    "valuation": 50.0,
+    "technical": 74.2,
+    "news_macro": 50.0,
+    "composite": 52.8
+   },
+   "technicals": {
+    "price": 124.71,
+    "regime": "above_200d",
+    "ma50": 124.53,
+    "ma200": 118.83,
+    "pct_vs_200d": 0.0495,
+    "ret_12m": 0.1245,
+    "from_52w_high": -0.0773,
+    "stop": 119.86,
+    "stop_method": "swing_atr",
+    "source": "paper_book+site_bars"
+   },
+   "valuation": {
+    "upside": -0.6389,
+    "expected_target": 45.03,
+    "base_target": 41.4,
+    "outside_model_range": true
+   },
+   "news": [],
+   "macro_exposure": 0,
+   "stability": {
+    "status": "confirmed",
+    "anchor_call": "AVOID",
+    "anchor_conviction": 60,
+    "anchor_composite": 52.8,
+    "anchor_price": 124.71,
+    "anchor_stop": 119.86,
+    "anchor_regime": "above_200d",
+    "anchor_filings": [
+     "10-Q 2026-11-30"
+    ],
+    "seen_filings": [
+     "0001696737-26-000024",
+     "0001992808-26-000032"
+    ],
+    "since": "2026-12-28T06:53:58Z"
+   }
+  }
+ }
+}

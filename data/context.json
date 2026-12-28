@@ -1,0 +1,72 @@
+{
+ "schema": "context/1",
+ "built_at": "2026-12-28T08:16:46Z",
+ "display_only": true,
+ "macro_banner": {
+  "v": 1,
+  "tz": "America/New_York",
+  "horizon_h": 48,
+  "built_at": "2026-12-28T08:16:46Z",
+  "stale": false,
+  "candidates": [],
+  "next_event": {
+   "kind": "nfp",
+   "label": "Jobs report",
+   "with": [],
+   "at": "2027-01-08T13:30:00Z",
+   "note": "Elevated volatility window",
+   "detail": {
+    "odds": "Kalshi: Jobs numbers in Dec 2026 — ≈48% on “Above 75,000”"
+   }
+  },
+  "refreshed_at": "2026-12-28T06:53:56Z"
+ },
+ "catalysts": {
+  "LMT": [
+   {
+    "kind": "news",
+    "text": "Lockheed Martin received a $276 million contract modification for the F-35 program.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-lands-276-211148953.html?.tsrc=rss",
+    "date": "2026-12-23",
+    "expires": "2026-12-28",
+    "basis": "catalyst-judge-1.0.0"
+   }
+  ],
+  "PEP": [
+   {
+    "kind": "news",
+    "text": "Activist Elliott, holding a $4B PepsiCo stake, is reportedly vetting board candidates amid CEO uncertainty.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/22/a-67-year-old-bought-1000-pepsico-shares-the-day-elliott-disclosed-a-4-billion-stake-now-the-hedge-fund-is-reportedly-approaching-board-candidates-the-ceos-job-is-reportedly-in-question/?.tsrc=rss",
+    "date": "2026-12-23",
+    "expires": "2026-12-28",
+    "basis": "catalyst-judge-1.0.0"
+   }
+  ],
+  "GILD": [
+   {
+    "kind": "news",
+    "text": "FDA granted accelerated approval to Gilead's CAR T-cell therapy Zenddmya.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/healthcare/articles/gilead-wins-fda-accelerated-approval-125400060.html?.tsrc=rss",
+    "date": "2026-12-23",
+    "expires": "2026-12-28",
+    "basis": "catalyst-judge-1.0.0"
+   }
+  ],
+  "BMY": [
+   {
+    "kind": "news",
+    "text": "FDA approved the first companion diagnostic for Bristol Myers Squibb's drug Augtyro.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-bmy-wins-181032979.html?.tsrc=rss",
+    "date": "2026-12-23",
+    "expires": "2026-12-28",
+    "basis": "catalyst-judge-1.0.0"
+   }
+  ]
+ },
+ "catalysts_built_at": "2026-12-27T21:43:38Z",
+ "footnote": "Filtered by AI from FT / Yahoo / SEC / Kalshi. Context only: not part of the call."
+}

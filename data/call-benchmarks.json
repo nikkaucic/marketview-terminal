@@ -1,0 +1,11 @@
+{
+  "about": "Closing prices of the S&P 500 fund (SPY) and the sector funds on each date a call was sealed, so the Record page can show how each call did against them since the call. The latest closes come from data/scorecards.json, which the engine refreshes nightly. Price only: dividends are not counted.",
+  "source": "Engine price store (investing-terminal data/prospective.sqlite, table price_closes, column close_raw), read read-only on 2026-12-17. For each call date, the last close on or before it -- the same rule the engine's grading uses for its entry bar. No split or other corporate action touched these funds in the period.",
+  "retireWhen": "The engine export carries the benchmark closes at each seal date on the decision rows (see the Guide, 'Since the call'). New seal dates are not in this file; calls on them show no since-the-call comparison until it is extended or retired.",
+  "at": {
+    "2026-08-28": { "on": "2026-08-28", "SPY": 769.3499755859375, "XLB": 53.18000030517578, "XLI": 177.13999938964844, "XLK": 185.69000244140625, "XLP": 85.44999694824219, "XLV": 171.16000366210938, "XLY": 117.20999908447266 },
+    "2026-09-06": { "on": "2026-09-04", "SPY": 770.1900024414062, "XLB": 52.439998626708984, "XLI": 175.27000427246094, "XLK": 187.27999877929688, "XLP": 84.58000183105469, "XLV": 171.4499969482422, "XLY": 114.91000366210938 },
+    "2026-09-07": { "on": "2026-09-04", "SPY": 770.1900024414062, "XLB": 52.439998626708984, "XLI": 175.27000427246094, "XLK": 187.27999877929688, "XLP": 84.58000183105469, "XLV": 171.4499969482422, "XLY": 114.91000366210938 },
+    "2026-10-08": { "on": "2026-10-08", "SPY": 773.9299926757812, "XLB": 49.27000045776367, "XLI": 168.39999389648438, "XLK": 197.77999877929688, "XLP": 83.41999816894531, "XLV": 168.16000366210938, "XLY": 111.70999908447266 }
+  }
+}
