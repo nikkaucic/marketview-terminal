@@ -35,6 +35,18 @@ export const metadata = {
     siteName: "MarketView",
     url: "https://marketview-terminal.vercel.app",
     type: "website",
+    description:
+      "What to buy now, what to wait for, what to close: an AI PM desk's calls " +
+      "on a quant-screened core book, with a paper book and a sealed record.",
+  },
+  // The card image comes from app/opengraph-image.tsx and app/twitter-image.tsx
+  // (Next adds og:image / twitter:image and their sizes automatically).
+  twitter: {
+    card: "summary_large_image",
+    title: "MarketView",
+    description:
+      "What to buy now, what to wait for, what to close: an AI PM desk's calls " +
+      "on a quant-screened core book, with a paper book and a sealed record.",
   },
   robots: { index: false, follow: false },
 };
